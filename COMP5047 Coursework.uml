@@ -90,4 +90,11 @@
     <ownedEnd xmi:type="uml:Property" xmi:id="_04iIYt7FEfG7GsYyqM6LzA" name="scanqrcode" type="_-X-tEN6_EfG7GsYyqM6LzA" association="_04fsIN7FEfG7GsYyqM6LzA"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Dependency" xmi:id="_UuPVsN7GEfG7GsYyqM6LzA" client="_Ri3l4N7GEfG7GsYyqM6LzA" supplier="_KkOyEN7BEfG7GsYyqM6LzA"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_qhemQN7LEfG7GsYyqM6LzA" memberEnd="_qhiQod7LEfG7GsYyqM6LzA _qhi3sN7LEfG7GsYyqM6LzA">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_qhhpkN7LEfG7GsYyqM6LzA" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_qhiQoN7LEfG7GsYyqM6LzA" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_qhiQod7LEfG7GsYyqM6LzA" name="scanqrcode" type="_-X-tEN6_EfG7GsYyqM6LzA" association="_qhemQN7LEfG7GsYyqM6LzA"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_qhi3sN7LEfG7GsYyqM6LzA" name="notifyofparcel" type="_4HpWQN6lEfG7GsYyqM6LzA" association="_qhemQN7LEfG7GsYyqM6LzA"/>
+  </packagedElement>
 </uml:Model>

@@ -441,4 +441,17 @@
     <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UuyvUN7GEfG7GsYyqM6LzA" id="(0.2857142857142857,0.03333333333333333)"/>
     <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_UuyvUd7GEfG7GsYyqM6LzA" id="(0.9642857142857143,0.3333333333333333)"/>
   </edges>
+  <edges xmi:type="notation:Connector" xmi:id="_qhnJIN7LEfG7GsYyqM6LzA" type="Association_Edge" source="_4H4m0N6lEfG7GsYyqM6LzA" target="_-YwJIN6_EfG7GsYyqM6LzA">
+    <children xmi:type="notation:DecorationNode" xmi:id="_qhnwMN7LEfG7GsYyqM6LzA" type="Association_NameLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_qhnwMd7LEfG7GsYyqM6LzA" y="40"/>
+    </children>
+    <children xmi:type="notation:DecorationNode" xmi:id="_qhoXQN7LEfG7GsYyqM6LzA" type="Association_StereotypeLabel">
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_qhoXQd7LEfG7GsYyqM6LzA" y="-20"/>
+    </children>
+    <styles xmi:type="notation:FontStyle" xmi:id="_qhnJId7LEfG7GsYyqM6LzA"/>
+    <element xmi:type="uml:Association" href="COMP5047%20Coursework.uml#_qhemQN7LEfG7GsYyqM6LzA"/>
+    <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_qhnJIt7LEfG7GsYyqM6LzA" points="[460, 430, -643984, -643984]$[420, 430, -643984, -643984]"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_qjR9EN7LEfG7GsYyqM6LzA" id="(0.0,0.5)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_qjR9Ed7LEfG7GsYyqM6LzA" id="(1.0,0.5)"/>
+  </edges>
 </notation:Diagram>
