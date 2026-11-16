@@ -138,4 +138,64 @@
     <ownedEnd xmi:type="uml:Property" xmi:id="_Sec_8t9sEfG7GsYyqM6LzA" name="actor3" type="_9VBEAN3qEfG1GdD0v7PUFw" association="_SecY4N9sEfG7GsYyqM6LzA"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_SednAN9sEfG7GsYyqM6LzA" name="signcontract" type="_OA854N9sEfG7GsYyqM6LzA" association="_SecY4N9sEfG7GsYyqM6LzA"/>
   </packagedElement>
+  <packagedElement xmi:type="uml:Activity" xmi:id="_5tOskN9sEfG7GsYyqM6LzA" name="Facility Booking" node="_21VtsOHCEfG7GsYyqM6LzA _JI-dIOHDEfG7GsYyqM6LzA _cfhbEOHDEfG7GsYyqM6LzA _svAhcOHDEfG7GsYyqM6LzA _VfNIEOHFEfG7GsYyqM6LzA _dNQ_8OHFEfG7GsYyqM6LzA _qw1SoOHFEfG7GsYyqM6LzA _5E_70OHFEfG7GsYyqM6LzA _U6nF4OHIEfG7GsYyqM6LzA _hxDM0OHIEfG7GsYyqM6LzA _olPdcOHIEfG7GsYyqM6LzA _tduH8OHLEfG7GsYyqM6LzA _zZcfgOHLEfG7GsYyqM6LzA _3HoBcOHLEfG7GsYyqM6LzA _BOSvcOHMEfG7GsYyqM6LzA _Cc6pQOHNEfG7GsYyqM6LzA _3V94EOHOEfG7GsYyqM6LzA _IC_2EOHPEfG7GsYyqM6LzA __2vJ0OHPEfG7GsYyqM6LzA _hZl1cOHQEfG7GsYyqM6LzA _xiw4cOHQEfG7GsYyqM6LzA" group="_MFoDYN9xEfG7GsYyqM6LzA _XIhJEN9xEfG7GsYyqM6LzA">
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Qjpe8OHDEfG7GsYyqM6LzA" target="_JI-dIOHDEfG7GsYyqM6LzA" source="_21VtsOHCEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_rjoTcOHDEfG7GsYyqM6LzA" target="_cfhbEOHDEfG7GsYyqM6LzA" source="_JI-dIOHDEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_zrM3gOHDEfG7GsYyqM6LzA" target="_svAhcOHDEfG7GsYyqM6LzA" source="_cfhbEOHDEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_bFQKkOHFEfG7GsYyqM6LzA" target="_VfNIEOHFEfG7GsYyqM6LzA" source="_svAhcOHDEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_h-ghYOHFEfG7GsYyqM6LzA" target="_qw1SoOHFEfG7GsYyqM6LzA" source="_VfNIEOHFEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_EwRQIOHGEfG7GsYyqM6LzA" name="[quits selection]" target="_5E_70OHFEfG7GsYyqM6LzA" source="_qw1SoOHFEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_FNaNMOHIEfG7GsYyqM6LzA" name="[else]" inPartition="_MFoDYN9xEfG7GsYyqM6LzA" target="_dNQ_8OHFEfG7GsYyqM6LzA" source="_qw1SoOHFEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_rpoUIOHLEfG7GsYyqM6LzA" target="_olPdcOHIEfG7GsYyqM6LzA" source="_hxDM0OHIEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_G8V3YOHMEfG7GsYyqM6LzA" target="_tduH8OHLEfG7GsYyqM6LzA" source="_BOSvcOHMEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Xxa-IOHMEfG7GsYyqM6LzA" name="[yes]" target="_BOSvcOHMEfG7GsYyqM6LzA" source="_3HoBcOHLEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_oSXn8OHMEfG7GsYyqM6LzA" target="_zZcfgOHLEfG7GsYyqM6LzA" source="_tduH8OHLEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_sSYgwOHMEfG7GsYyqM6LzA" target="_3HoBcOHLEfG7GsYyqM6LzA" source="_zZcfgOHLEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_iSrPAOHPEfG7GsYyqM6LzA" name="[no]" inPartition="_XIhJEN9xEfG7GsYyqM6LzA" target="_IC_2EOHPEfG7GsYyqM6LzA" source="_3HoBcOHLEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_LgWRQOHQEfG7GsYyqM6LzA" name="[yes]" inPartition="_XIhJEN9xEfG7GsYyqM6LzA" target="__2vJ0OHPEfG7GsYyqM6LzA" source="_IC_2EOHPEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_MPw8AOHQEfG7GsYyqM6LzA" name="second user" target="_BOSvcOHMEfG7GsYyqM6LzA" source="__2vJ0OHPEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_PurS4OHQEfG7GsYyqM6LzA" name="first user" target="_3V94EOHOEfG7GsYyqM6LzA" source="__2vJ0OHPEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_VHDs0OHQEfG7GsYyqM6LzA" name="[no]" inPartition="_XIhJEN9xEfG7GsYyqM6LzA" target="_Cc6pQOHNEfG7GsYyqM6LzA" source="_IC_2EOHPEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_gMmd4OHQEfG7GsYyqM6LzA" target="_U6nF4OHIEfG7GsYyqM6LzA" source="_dNQ_8OHFEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_jIlt4OHQEfG7GsYyqM6LzA" target="_xiw4cOHQEfG7GsYyqM6LzA" source="_3V94EOHOEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_kGuKEOHQEfG7GsYyqM6LzA" target="_hxDM0OHIEfG7GsYyqM6LzA" source="_U6nF4OHIEfG7GsYyqM6LzA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_3GtpMOHQEfG7GsYyqM6LzA" target="_hZl1cOHQEfG7GsYyqM6LzA" source="_xiw4cOHQEfG7GsYyqM6LzA"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_MFoDYN9xEfG7GsYyqM6LzA" name="Resident" node="_JI-dIOHDEfG7GsYyqM6LzA _dNQ_8OHFEfG7GsYyqM6LzA _qw1SoOHFEfG7GsYyqM6LzA _tduH8OHLEfG7GsYyqM6LzA _xiw4cOHQEfG7GsYyqM6LzA" edge="_FNaNMOHIEfG7GsYyqM6LzA"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_XIhJEN9xEfG7GsYyqM6LzA" name="System" node="_svAhcOHDEfG7GsYyqM6LzA _hxDM0OHIEfG7GsYyqM6LzA _3HoBcOHLEfG7GsYyqM6LzA _Cc6pQOHNEfG7GsYyqM6LzA _IC_2EOHPEfG7GsYyqM6LzA __2vJ0OHPEfG7GsYyqM6LzA" edge="_iSrPAOHPEfG7GsYyqM6LzA _LgWRQOHQEfG7GsYyqM6LzA _VHDs0OHQEfG7GsYyqM6LzA"/>
+    <node xmi:type="uml:InitialNode" xmi:id="_21VtsOHCEfG7GsYyqM6LzA" name="" outgoing="_Qjpe8OHDEfG7GsYyqM6LzA"/>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_JI-dIOHDEfG7GsYyqM6LzA" name="Resident selects Book a Facility" incoming="_Qjpe8OHDEfG7GsYyqM6LzA" outgoing="_rjoTcOHDEfG7GsYyqM6LzA" inPartition="_MFoDYN9xEfG7GsYyqM6LzA"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_cfhbEOHDEfG7GsYyqM6LzA" name="Message to request all facilities" incoming="_rjoTcOHDEfG7GsYyqM6LzA" outgoing="_zrM3gOHDEfG7GsYyqM6LzA">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_cfkeYOHDEfG7GsYyqM6LzA" value="1"/>
+    </node>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_svAhcOHDEfG7GsYyqM6LzA" name="Compile list of all facilities at that site" incoming="_zrM3gOHDEfG7GsYyqM6LzA" outgoing="_bFQKkOHFEfG7GsYyqM6LzA" inPartition="_XIhJEN9xEfG7GsYyqM6LzA"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_VfNIEOHFEfG7GsYyqM6LzA" name="Send list to Resident" incoming="_bFQKkOHFEfG7GsYyqM6LzA" outgoing="_h-ghYOHFEfG7GsYyqM6LzA">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_VfO9QOHFEfG7GsYyqM6LzA" value="1"/>
+    </node>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_dNQ_8OHFEfG7GsYyqM6LzA" name="Resident selects a facility" incoming="_FNaNMOHIEfG7GsYyqM6LzA" outgoing="_gMmd4OHQEfG7GsYyqM6LzA" inPartition="_MFoDYN9xEfG7GsYyqM6LzA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_qw1SoOHFEfG7GsYyqM6LzA" name="" incoming="_h-ghYOHFEfG7GsYyqM6LzA" outgoing="_EwRQIOHGEfG7GsYyqM6LzA _FNaNMOHIEfG7GsYyqM6LzA" inPartition="_MFoDYN9xEfG7GsYyqM6LzA"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_5E_70OHFEfG7GsYyqM6LzA" name="" incoming="_EwRQIOHGEfG7GsYyqM6LzA"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_U6nF4OHIEfG7GsYyqM6LzA" name="Message to fetch booked times" incoming="_gMmd4OHQEfG7GsYyqM6LzA" outgoing="_kGuKEOHQEfG7GsYyqM6LzA">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_U6ns8OHIEfG7GsYyqM6LzA" value="1"/>
+    </node>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_hxDM0OHIEfG7GsYyqM6LzA" name="Fetch calendar of booked timings" incoming="_kGuKEOHQEfG7GsYyqM6LzA" outgoing="_rpoUIOHLEfG7GsYyqM6LzA" inPartition="_XIhJEN9xEfG7GsYyqM6LzA"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_olPdcOHIEfG7GsYyqM6LzA" name="Send timetable to Resident" incoming="_rpoUIOHLEfG7GsYyqM6LzA">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_olQEgOHIEfG7GsYyqM6LzA" value="1"/>
+    </node>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_tduH8OHLEfG7GsYyqM6LzA" name="Resident selects a time" incoming="_G8V3YOHMEfG7GsYyqM6LzA" outgoing="_oSXn8OHMEfG7GsYyqM6LzA" inPartition="_MFoDYN9xEfG7GsYyqM6LzA"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_zZcfgOHLEfG7GsYyqM6LzA" name="Send selected time to database" incoming="_oSXn8OHMEfG7GsYyqM6LzA" outgoing="_sSYgwOHMEfG7GsYyqM6LzA">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_zZdGkOHLEfG7GsYyqM6LzA" value="1"/>
+    </node>
+    <node xmi:type="uml:DecisionNode" xmi:id="_3HoBcOHLEfG7GsYyqM6LzA" name="Is time already booked?" incoming="_sSYgwOHMEfG7GsYyqM6LzA" outgoing="_Xxa-IOHMEfG7GsYyqM6LzA _iSrPAOHPEfG7GsYyqM6LzA" inPartition="_XIhJEN9xEfG7GsYyqM6LzA"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_BOSvcOHMEfG7GsYyqM6LzA" name="Tell user time is booked" incoming="_Xxa-IOHMEfG7GsYyqM6LzA _MPw8AOHQEfG7GsYyqM6LzA" outgoing="_G8V3YOHMEfG7GsYyqM6LzA">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_BOTWgOHMEfG7GsYyqM6LzA" value="1"/>
+    </node>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_Cc6pQOHNEfG7GsYyqM6LzA" name="Add time to booking database" incoming="_VHDs0OHQEfG7GsYyqM6LzA" inPartition="_XIhJEN9xEfG7GsYyqM6LzA"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_3V94EOHOEfG7GsYyqM6LzA" name="Send booking confirmation message" incoming="_PurS4OHQEfG7GsYyqM6LzA" outgoing="_jIlt4OHQEfG7GsYyqM6LzA">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_3V-fIOHOEfG7GsYyqM6LzA" value="1"/>
+    </node>
+    <node xmi:type="uml:DecisionNode" xmi:id="_IC_2EOHPEfG7GsYyqM6LzA" name="Are two users booking the same time?" incoming="_iSrPAOHPEfG7GsYyqM6LzA" outgoing="_LgWRQOHQEfG7GsYyqM6LzA _VHDs0OHQEfG7GsYyqM6LzA" inPartition="_XIhJEN9xEfG7GsYyqM6LzA"/>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="__2vJ0OHPEfG7GsYyqM6LzA" name="Add earlier timestamped time to database" incoming="_LgWRQOHQEfG7GsYyqM6LzA" outgoing="_MPw8AOHQEfG7GsYyqM6LzA _PurS4OHQEfG7GsYyqM6LzA" inPartition="_XIhJEN9xEfG7GsYyqM6LzA"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_hZl1cOHQEfG7GsYyqM6LzA" name="" incoming="_3GtpMOHQEfG7GsYyqM6LzA"/>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_xiw4cOHQEfG7GsYyqM6LzA" name="View Confirmation Message" incoming="_jIlt4OHQEfG7GsYyqM6LzA" outgoing="_3GtpMOHQEfG7GsYyqM6LzA" inPartition="_MFoDYN9xEfG7GsYyqM6LzA"/>
+  </packagedElement>
 </uml:Model>
