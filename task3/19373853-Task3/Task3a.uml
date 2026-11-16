@@ -3,24 +3,46 @@
   <packageImport xmi:type="uml:PackageImport" xmi:id="_KrqUMNHmEfGCf9WNTH_nTg">
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
-  <packagedElement xmi:type="uml:Actor" xmi:id="_q8-YENHpEfGCf9WNTH_nTg" name="Accommodation staff"/>
-  <packagedElement xmi:type="uml:Component" xmi:id="_eYkaUNH_EfGCf9WNTH_nTg" name="Accomodation subsystem" useCase="_Uu0cYNIAEfGCf9WNTH_nTg _VQ8SANIAEfGCf9WNTH_nTg _VdrGcNIAEfGCf9WNTH_nTg _VqhPoNIAEfGCf9WNTH_nTg _V3PdANIAEfGCf9WNTH_nTg _WRMOENIAEfGCf9WNTH_nTg _NLGE4NIDEfGCf9WNTH_nTg _NVvOoNIDEfGCf9WNTH_nTg _Nk_yoNIDEfGCf9WNTH_nTg _NyW5MNIDEfGCf9WNTH_nTg">
+  <packagedElement xmi:type="uml:Component" xmi:id="_eYkaUNH_EfGCf9WNTH_nTg" name="Accomodation subsystem" useCase="_Uu0cYNIAEfGCf9WNTH_nTg _VdrGcNIAEfGCf9WNTH_nTg _V3PdANIAEfGCf9WNTH_nTg _WRMOENIAEfGCf9WNTH_nTg _NLGE4NIDEfGCf9WNTH_nTg _NVvOoNIDEfGCf9WNTH_nTg _Nk_yoNIDEfGCf9WNTH_nTg _NyW5MNIDEfGCf9WNTH_nTg">
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Uu0cYNIAEfGCf9WNTH_nTg" name="Upload certificates" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_VQ8SANIAEfGCf9WNTH_nTg" name="Use web platform" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_VdrGcNIAEfGCf9WNTH_nTg" name="UseCase3" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_VqhPoNIAEfGCf9WNTH_nTg" name="UseCase4" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_V3PdANIAEfGCf9WNTH_nTg" name="UseCase5" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_WRMOENIAEfGCf9WNTH_nTg" name="UseCase6" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_WRMOENIAEfGCf9WNTH_nTg" name="View and retrieve certiifcates" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_NLGE4NIDEfGCf9WNTH_nTg" name="UseCase7" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_NVvOoNIDEfGCf9WNTH_nTg" name="UseCase8" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Nk_yoNIDEfGCf9WNTH_nTg" name="UseCase9" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_NyW5MNIDEfGCf9WNTH_nTg" name="UseCase10" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_NyW5MNIDEfGCf9WNTH_nTg" name="Archive outdated certificates" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_57WyMNIFEfGCf9WNTH_nTg" memberEnd="_57bDoNIFEfGCf9WNTH_nTg _57bqsNIFEfGCf9WNTH_nTg">
-    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_57Z1gNIFEfGCf9WNTH_nTg" source="org.eclipse.papyrus">
-      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_57Z1gdIFEfGCf9WNTH_nTg" key="nature" value="UML_Nature"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_q8-YENHpEfGCf9WNTH_nTg" name="Accommodation staff"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_bUH6wOHKEfGGZ9oM7KWDBw" memberEnd="_bUKXAOHKEfGGZ9oM7KWDBw _bUKXAeHKEfGGZ9oM7KWDBw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_bUJv8OHKEfGGZ9oM7KWDBw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_bUJv8eHKEfGGZ9oM7KWDBw" key="nature" value="UML_Nature"/>
     </eAnnotations>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_57bDoNIFEfGCf9WNTH_nTg" name="use web platform" type="_VQ8SANIAEfGCf9WNTH_nTg" association="_57WyMNIFEfGCf9WNTH_nTg"/>
-    <ownedEnd xmi:type="uml:Property" xmi:id="_57bqsNIFEfGCf9WNTH_nTg" name="accommodation staff" type="_q8-YENHpEfGCf9WNTH_nTg" association="_57WyMNIFEfGCf9WNTH_nTg"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_bUKXAOHKEfGGZ9oM7KWDBw" name="upload certificates" type="_WRMOENIAEfGCf9WNTH_nTg" association="_bUH6wOHKEfGGZ9oM7KWDBw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_bUKXAeHKEfGGZ9oM7KWDBw" name="accommodation staff" type="_q8-YENHpEfGCf9WNTH_nTg" association="_bUH6wOHKEfGGZ9oM7KWDBw"/>
   </packagedElement>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_kAQkcOHKEfGGZ9oM7KWDBw" name="Compliance manager"/>
+  <packagedElement xmi:type="uml:Actor" xmi:id="_qAoLcOHKEfGGZ9oM7KWDBw" name="CopyOf_Safety officer_7"/>
+  <packagedElement xmi:type="uml:Association" xmi:id="_8H0vcOHMEfGGZ9oM7KWDBw" memberEnd="_8H2koOHMEfGGZ9oM7KWDBw _8H2koeHMEfGGZ9oM7KWDBw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_8H19kOHMEfGGZ9oM7KWDBw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_8H19keHMEfGGZ9oM7KWDBw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_8H2koOHMEfGGZ9oM7KWDBw" name="view and retrieve certiifcates" type="_WRMOENIAEfGCf9WNTH_nTg" association="_8H0vcOHMEfGGZ9oM7KWDBw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_8H2koeHMEfGGZ9oM7KWDBw" name="compliance manager" type="_kAQkcOHKEfGGZ9oM7KWDBw" association="_8H0vcOHMEfGGZ9oM7KWDBw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_-0ZqcOHMEfGGZ9oM7KWDBw" memberEnd="_-0a4kuHMEfGGZ9oM7KWDBw _-0a4k-HMEfGGZ9oM7KWDBw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_-0a4kOHMEfGGZ9oM7KWDBw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_-0a4keHMEfGGZ9oM7KWDBw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_-0a4kuHMEfGGZ9oM7KWDBw" name="upload certificates" type="_Uu0cYNIAEfGCf9WNTH_nTg" association="_-0ZqcOHMEfGGZ9oM7KWDBw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_-0a4k-HMEfGGZ9oM7KWDBw" name="compliance manager" type="_kAQkcOHKEfGGZ9oM7KWDBw" association="_-0ZqcOHMEfGGZ9oM7KWDBw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Association" xmi:id="_LBKiQOHNEfGGZ9oM7KWDBw" memberEnd="_LBMXcOHNEfGGZ9oM7KWDBw _LBMXceHNEfGGZ9oM7KWDBw">
+    <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_LBLwYOHNEfGGZ9oM7KWDBw" source="org.eclipse.papyrus">
+      <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_LBLwYeHNEfGGZ9oM7KWDBw" key="nature" value="UML_Nature"/>
+    </eAnnotations>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_LBMXcOHNEfGGZ9oM7KWDBw" name="archive outdated certificates" type="_NyW5MNIDEfGCf9WNTH_nTg" association="_LBKiQOHNEfGGZ9oM7KWDBw"/>
+    <ownedEnd xmi:type="uml:Property" xmi:id="_LBMXceHNEfGGZ9oM7KWDBw" name="compliance manager" type="_kAQkcOHKEfGGZ9oM7KWDBw" association="_LBKiQOHNEfGGZ9oM7KWDBw"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Package" xmi:id="_sNH7YOHOEfGGZ9oM7KWDBw" name="Package10"/>
 </uml:Model>
