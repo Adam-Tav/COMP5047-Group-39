@@ -14,7 +14,7 @@
       <layoutConstraint xmi:type="notation:Location" xmi:id="_q9IJFdHpEfGCf9WNTH_nTg" y="15"/>
     </children>
     <element xmi:type="uml:Actor" href="Task3a.uml#_q8-YENHpEfGCf9WNTH_nTg"/>
-    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_q9G68dHpEfGCf9WNTH_nTg" x="100" y="300" width="121" height="161"/>
+    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_q9G68dHpEfGCf9WNTH_nTg" x="100" y="60" width="121" height="161"/>
   </children>
   <children xmi:type="notation:Shape" xmi:id="_eYm2kNH_EfGCf9WNTH_nTg" type="Classifier_SubjectShape">
     <children xmi:type="notation:DecorationNode" xmi:id="_eYm2ktH_EfGCf9WNTH_nTg" type="Classifier_NameLabel"/>
@@ -33,7 +33,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Uu-0c9IAEfGCf9WNTH_nTg"/>
         </children>
         <element xmi:type="uml:UseCase" href="Task3a.uml#_Uu0cYNIAEfGCf9WNTH_nTg"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Uu-NYdIAEfGCf9WNTH_nTg" x="254" y="174"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Uu-NYdIAEfGCf9WNTH_nTg" x="194" y="94"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_VQ_VUNIAEfGCf9WNTH_nTg" type="UseCase_Shape_CCN">
         <children xmi:type="notation:DecorationNode" xmi:id="_VQ_VUtIAEfGCf9WNTH_nTg" type="UseCase_NameLabel_CCN"/>
@@ -46,7 +46,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VQ_8ZNIAEfGCf9WNTH_nTg"/>
         </children>
         <element xmi:type="uml:UseCase" href="Task3a.uml#_VQ8SANIAEfGCf9WNTH_nTg"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VQ_VUdIAEfGCf9WNTH_nTg" x="254" y="94"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VQ_VUdIAEfGCf9WNTH_nTg" x="194" y="14"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_VdtisNIAEfGCf9WNTH_nTg" type="UseCase_Shape_CCN">
         <children xmi:type="notation:DecorationNode" xmi:id="_VdtistIAEfGCf9WNTH_nTg" type="UseCase_NameLabel_CCN"/>
@@ -59,7 +59,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VdtiuNIAEfGCf9WNTH_nTg"/>
         </children>
         <element xmi:type="uml:UseCase" href="Task3a.uml#_VdrGcNIAEfGCf9WNTH_nTg"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VdtisdIAEfGCf9WNTH_nTg" x="574" y="174"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VdtisdIAEfGCf9WNTH_nTg" x="614" y="14"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_Vqjr4NIAEfGCf9WNTH_nTg" type="UseCase_Shape_CCN">
         <children xmi:type="notation:DecorationNode" xmi:id="_Vqjr4tIAEfGCf9WNTH_nTg" type="UseCase_NameLabel_CCN"/>
@@ -72,7 +72,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Vqjr6NIAEfGCf9WNTH_nTg"/>
         </children>
         <element xmi:type="uml:UseCase" href="Task3a.uml#_VqhPoNIAEfGCf9WNTH_nTg"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Vqjr4dIAEfGCf9WNTH_nTg" x="414" y="274"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Vqjr4dIAEfGCf9WNTH_nTg" x="394" y="14"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_V3R5QNIAEfGCf9WNTH_nTg" type="UseCase_Shape_CCN">
         <children xmi:type="notation:DecorationNode" xmi:id="_V3SgUNIAEfGCf9WNTH_nTg" type="UseCase_NameLabel_CCN"/>
@@ -85,7 +85,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_V3SgVtIAEfGCf9WNTH_nTg"/>
         </children>
         <element xmi:type="uml:UseCase" href="Task3a.uml#_V3PdANIAEfGCf9WNTH_nTg"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_V3R5QdIAEfGCf9WNTH_nTg" x="414" y="174"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_V3R5QdIAEfGCf9WNTH_nTg" x="394" y="94"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_WRUJ4NIAEfGCf9WNTH_nTg" type="UseCase_Shape_CCN">
         <children xmi:type="notation:DecorationNode" xmi:id="_WRUw8NIAEfGCf9WNTH_nTg" type="UseCase_NameLabel_CCN"/>
@@ -98,7 +98,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WRUw9tIAEfGCf9WNTH_nTg"/>
         </children>
         <element xmi:type="uml:UseCase" href="Task3a.uml#_WRMOENIAEfGCf9WNTH_nTg"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WRUJ4dIAEfGCf9WNTH_nTg" x="254" y="274"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_WRUJ4dIAEfGCf9WNTH_nTg" x="194" y="194"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_NLJvQNIDEfGCf9WNTH_nTg" type="UseCase_Shape_CCN">
         <children xmi:type="notation:DecorationNode" xmi:id="_NLJvQtIDEfGCf9WNTH_nTg" type="UseCase_NameLabel_CCN"/>
@@ -111,7 +111,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NLJvSNIDEfGCf9WNTH_nTg"/>
         </children>
         <element xmi:type="uml:UseCase" href="Task3a.uml#_NLGE4NIDEfGCf9WNTH_nTg"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NLJvQdIDEfGCf9WNTH_nTg" x="575" y="274"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NLJvQdIDEfGCf9WNTH_nTg" x="614" y="94"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_NVxq4NIDEfGCf9WNTH_nTg" type="UseCase_Shape_CCN">
         <children xmi:type="notation:DecorationNode" xmi:id="_NVyR8NIDEfGCf9WNTH_nTg" type="UseCase_NameLabel_CCN"/>
@@ -124,7 +124,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NVyR9tIDEfGCf9WNTH_nTg"/>
         </children>
         <element xmi:type="uml:UseCase" href="Task3a.uml#_NVvOoNIDEfGCf9WNTH_nTg"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NVxq4dIDEfGCf9WNTH_nTg" x="574" y="374"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NVxq4dIDEfGCf9WNTH_nTg" x="394" y="294"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_NlC18NIDEfGCf9WNTH_nTg" type="UseCase_Shape_CCN">
         <children xmi:type="notation:DecorationNode" xmi:id="_NlC18tIDEfGCf9WNTH_nTg" type="UseCase_NameLabel_CCN"/>
@@ -137,7 +137,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NlC1-NIDEfGCf9WNTH_nTg"/>
         </children>
         <element xmi:type="uml:UseCase" href="Task3a.uml#_Nk_yoNIDEfGCf9WNTH_nTg"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NlC18dIDEfGCf9WNTH_nTg" x="414" y="374"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NlC18dIDEfGCf9WNTH_nTg" x="394" y="194"/>
       </children>
       <children xmi:type="notation:Shape" xmi:id="_NyZVcNIDEfGCf9WNTH_nTg" type="UseCase_Shape_CCN">
         <children xmi:type="notation:DecorationNode" xmi:id="_NyZ8gNIDEfGCf9WNTH_nTg" type="UseCase_NameLabel_CCN"/>
@@ -150,7 +150,7 @@
           <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NyZ8htIDEfGCf9WNTH_nTg"/>
         </children>
         <element xmi:type="uml:UseCase" href="Task3a.uml#_NyW5MNIDEfGCf9WNTH_nTg"/>
-        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NyZVcdIDEfGCf9WNTH_nTg" x="254" y="374"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_NyZVcdIDEfGCf9WNTH_nTg" x="194" y="294"/>
       </children>
       <layoutConstraint xmi:type="notation:Bounds" xmi:id="_eYm2ltH_EfGCf9WNTH_nTg"/>
     </children>
@@ -165,15 +165,17 @@
   <element xmi:type="uml:Model" href="Task3a.uml#_KqLGcNHmEfGCf9WNTH_nTg"/>
   <edges xmi:type="notation:Connector" xmi:id="_57euANIFEfGCf9WNTH_nTg" type="Association_Edge" source="_q9G68NHpEfGCf9WNTH_nTg" target="_VQ_VUNIAEfGCf9WNTH_nTg">
     <children xmi:type="notation:DecorationNode" xmi:id="_57fVENIFEfGCf9WNTH_nTg" type="Association_NameLabel">
-      <layoutConstraint xmi:type="notation:Location" xmi:id="_57fVEdIFEfGCf9WNTH_nTg" y="40"/>
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_KJW_QOHHEfGGZ9oM7KWDBw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_57fVEdIFEfGCf9WNTH_nTg" x="-1" y="39"/>
     </children>
     <children xmi:type="notation:DecorationNode" xmi:id="_57fVEtIFEfGCf9WNTH_nTg" type="Association_StereotypeLabel">
-      <layoutConstraint xmi:type="notation:Location" xmi:id="_57fVE9IFEfGCf9WNTH_nTg" y="-20"/>
+      <styles xmi:type="notation:BooleanValueStyle" xmi:id="_KJh-YOHHEfGGZ9oM7KWDBw" name="IS_UPDATED_POSITION" booleanValue="true"/>
+      <layoutConstraint xmi:type="notation:Location" xmi:id="_57fVE9IFEfGCf9WNTH_nTg" x="2" y="-17"/>
     </children>
     <styles xmi:type="notation:FontStyle" xmi:id="_57euAdIFEfGCf9WNTH_nTg"/>
     <element xmi:type="uml:Association" href="Task3a.uml#_57WyMNIFEfGCf9WNTH_nTg"/>
     <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_57euAtIFEfGCf9WNTH_nTg" points="[100, 400, -643984, -643984]$[564, 220, -643984, -643984]"/>
-    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_57uloNIFEfGCf9WNTH_nTg" id="(0.9917355371900827,0.4968944099378882)"/>
-    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_57vMsNIFEfGCf9WNTH_nTg" id="(0.02857142857142857,0.6666666666666666)"/>
+    <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_57uloNIFEfGCf9WNTH_nTg" id="(1.0,0.4968944099378882)"/>
+    <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_57vMsNIFEfGCf9WNTH_nTg" id="(0.0,0.6666666666666666)"/>
   </edges>
 </notation:Diagram>
