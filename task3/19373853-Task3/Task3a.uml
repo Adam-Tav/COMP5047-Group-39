@@ -3,7 +3,7 @@
   <packageImport xmi:type="uml:PackageImport" xmi:id="_KrqUMNHmEfGCf9WNTH_nTg">
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
-  <packagedElement xmi:type="uml:Component" xmi:id="_eYkaUNH_EfGCf9WNTH_nTg" name="Accomodation subsystem" useCase="_Uu0cYNIAEfGCf9WNTH_nTg _VdrGcNIAEfGCf9WNTH_nTg _V3PdANIAEfGCf9WNTH_nTg _WRMOENIAEfGCf9WNTH_nTg _NLGE4NIDEfGCf9WNTH_nTg _NVvOoNIDEfGCf9WNTH_nTg _Nk_yoNIDEfGCf9WNTH_nTg _NyW5MNIDEfGCf9WNTH_nTg _W6gbEOIKEfGtBPg5Wbnmmw _YF_90OIKEfGtBPg5Wbnmmw _UM0s0OIKEfGtBPg5Wbnmmw _AoHI4OJ_EfGqh7Hp8ZPOxw _BQAPUOJ_EfGqh7Hp8ZPOxw _KwejMOKDEfGqh7Hp8ZPOxw _PXgYsOKDEfGqh7Hp8ZPOxw _Pwb2EOKDEfGqh7Hp8ZPOxw _R9arAOKDEfGqh7Hp8ZPOxw _SS4ksOKDEfGqh7Hp8ZPOxw _8t3uoOKDEfGqh7Hp8ZPOxw _a2bBIOKFEfGqh7Hp8ZPOxw _bdkgsOKFEfGqh7Hp8ZPOxw _Qel1MOKGEfGqh7Hp8ZPOxw _uHl6YOKGEfGqh7Hp8ZPOxw _LZE3cOKHEfGqh7Hp8ZPOxw">
+  <packagedElement xmi:type="uml:Component" xmi:id="_eYkaUNH_EfGCf9WNTH_nTg" name="Accomodation subsystem" useCase="_Uu0cYNIAEfGCf9WNTH_nTg _VdrGcNIAEfGCf9WNTH_nTg _V3PdANIAEfGCf9WNTH_nTg _WRMOENIAEfGCf9WNTH_nTg _NLGE4NIDEfGCf9WNTH_nTg _NVvOoNIDEfGCf9WNTH_nTg _Nk_yoNIDEfGCf9WNTH_nTg _NyW5MNIDEfGCf9WNTH_nTg _W6gbEOIKEfGtBPg5Wbnmmw _YF_90OIKEfGtBPg5Wbnmmw _UM0s0OIKEfGtBPg5Wbnmmw _AoHI4OJ_EfGqh7Hp8ZPOxw _BQAPUOJ_EfGqh7Hp8ZPOxw _KwejMOKDEfGqh7Hp8ZPOxw _PXgYsOKDEfGqh7Hp8ZPOxw _Pwb2EOKDEfGqh7Hp8ZPOxw _R9arAOKDEfGqh7Hp8ZPOxw _SS4ksOKDEfGqh7Hp8ZPOxw _a2bBIOKFEfGqh7Hp8ZPOxw _Qel1MOKGEfGqh7Hp8ZPOxw _uHl6YOKGEfGqh7Hp8ZPOxw _LZE3cOKHEfGqh7Hp8ZPOxw _6n3KwOKLEfGqh7Hp8ZPOxw _68f-AOKLEfGqh7Hp8ZPOxw _7LcY8OKLEfGqh7Hp8ZPOxw _Fk-YkOKMEfGqh7Hp8ZPOxw _F4VZcOKMEfGqh7Hp8ZPOxw _GLFWUOKMEfGqh7Hp8ZPOxw">
     <ownedComment xmi:type="uml:Comment" xmi:id="_b1Ji8OJ0EfGSnYPettpzhg"/>
     <ownedComment xmi:type="uml:Comment" xmi:id="_cbULEOJ0EfGSnYPettpzhg"/>
     <ownedComment xmi:type="uml:Comment" xmi:id="_csezkOJ0EfGSnYPettpzhg"/>
@@ -17,8 +17,6 @@
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_NVvOoNIDEfGCf9WNTH_nTg" name="Application processing via SIS" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Nk_yoNIDEfGCf9WNTH_nTg" name="Define application rules" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_NyW5MNIDEfGCf9WNTH_nTg" name="Archive outdated certificates" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_9Q7Y0OIJEfGtBPg5Wbnmmw" name="CopyOf_UseCase3_8"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_9qE4oOIJEfGtBPg5Wbnmmw" name="CopyOf_UseCase3_9"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_W6gbEOIKEfGtBPg5Wbnmmw" name="Generate tenenacy agreements" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_YF_90OIKEfGtBPg5Wbnmmw" name="Run optimization engine" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_UM0s0OIKEfGtBPg5Wbnmmw" name="Review specific room allocations" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
@@ -29,17 +27,16 @@
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Pwb2EOKDEfGqh7Hp8ZPOxw" name="Ingest telemetry for predictive maintenance" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_R9arAOKDEfGqh7Hp8ZPOxw" name="Dispatch work orders" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_SS4ksOKDEfGqh7Hp8ZPOxw" name="Generate deep cleaning schedules" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_8t3HkOKDEfGqh7Hp8ZPOxw" name="CopyOf_UseCase22_25"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_8t3uoOKDEfGqh7Hp8ZPOxw" name="CopyOf_UseCase23_25" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_8t3uoeKDEfGqh7Hp8ZPOxw" name="CopyOf_UseCase24_25"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_-gSugOKDEfGqh7Hp8ZPOxw" name="CopyOf_UseCase22_28"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_-gTVkOKDEfGqh7Hp8ZPOxw" name="CopyOf_UseCase24_28"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_-gTVkeKDEfGqh7Hp8ZPOxw" name="CopyOf_UseCase23_28"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_a2bBIOKFEfGqh7Hp8ZPOxw" name="Manage warden recruitment" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
-    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_bdkgsOKFEfGqh7Hp8ZPOxw" name="CopyOf_UseCase32_32" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Qel1MOKGEfGqh7Hp8ZPOxw" name="Alert prior to certificate expiration" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_uHl6YOKGEfGqh7Hp8ZPOxw" name="Duty roster scheduling" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_LZE3cOKHEfGqh7Hp8ZPOxw" name="Warden performance oversight" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_6n3KwOKLEfGqh7Hp8ZPOxw" name="Automatic rent invoicing" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_68f-AOKLEfGqh7Hp8ZPOxw" name="Review rent damage reports" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_7LcY8OKLEfGqh7Hp8ZPOxw" name="Deposit refunds" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Fk-YkOKMEfGqh7Hp8ZPOxw" name="Tracking room occupancy " subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_F4VZcOKMEfGqh7Hp8ZPOxw" name="Utility analytics" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
+    <ownedUseCase xmi:type="uml:UseCase" xmi:id="_GLFWUOKMEfGqh7Hp8ZPOxw" name="SLA maintenace bottlenecks" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Actor" xmi:id="_q8-YENHpEfGCf9WNTH_nTg" name="Accommodation staff"/>
   <packagedElement xmi:type="uml:Association" xmi:id="_bUH6wOHKEfGGZ9oM7KWDBw" memberEnd="_bUKXAOHKEfGGZ9oM7KWDBw _bUKXAeHKEfGGZ9oM7KWDBw">
