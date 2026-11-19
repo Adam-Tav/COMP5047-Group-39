@@ -3,4 +3,13 @@
   <packageImport xmi:type="uml:PackageImport" xmi:id="_lH1zYOHREfG7GsYyqM6LzA">
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
+  <packagedElement xmi:type="uml:Component" xmi:id="_rMjqgOQkEfG7GsYyqM6LzA" name="Contract"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_NseyoOQ2EfG7GsYyqM6LzA" name="FacilityBooking"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_WZCTEOQ2EfG7GsYyqM6LzA" name="ParcelCollection"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_aBdyUOQ2EfG7GsYyqM6LzA" name="MaintenanceReporting"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_lnvR4OQ2EfG7GsYyqM6LzA" name="VisitorManagement"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_tVoKoOQ2EfG7GsYyqM6LzA" name="DigitalKey"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_3i528OQ2EfG7GsYyqM6LzA" name="RoomInventory"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_8LPUAOQ2EfG7GsYyqM6LzA" name="VirtualTour"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_-8nPcOQ2EfG7GsYyqM6LzA" name="RoomSelection"/>
 </uml:Model>
