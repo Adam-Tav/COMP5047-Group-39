@@ -1,9 +1,43 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_7X_1QOEtEfG_PtrsnBMzrw" type="PapyrusUMLClassDiagram" name="Task3b Class Diagram" measurementUnit="Pixel">
-  <styles xmi:type="notation:StringValueStyle" xmi:id="_7X_1QeEtEfG_PtrsnBMzrw" name="diagram_compatibility_version" stringValue="1.4.0"/>
-  <styles xmi:type="notation:DiagramStyle" xmi:id="_7X_1QuEtEfG_PtrsnBMzrw"/>
-  <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_7X_1Q-EtEfG_PtrsnBMzrw" diagramKindId="org.eclipse.papyrus.uml.diagram.class">
-    <owner xmi:type="uml:Model" href="Task3b.uml#_1jPoYOEtEfG_PtrsnBMzrw"/>
-  </styles>
-  <element xmi:type="uml:Model" href="Task3b.uml#_1jPoYOEtEfG_PtrsnBMzrw"/>
-</notation:Diagram>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML">
+  <notation:Diagram xmi:id="_7X_1QOEtEfG_PtrsnBMzrw" type="PapyrusUMLClassDiagram" name="Task3b Class Diagram" measurementUnit="Pixel">
+    <styles xmi:type="notation:StringValueStyle" xmi:id="_7X_1QeEtEfG_PtrsnBMzrw" name="diagram_compatibility_version" stringValue="1.4.0"/>
+    <styles xmi:type="notation:DiagramStyle" xmi:id="_7X_1QuEtEfG_PtrsnBMzrw"/>
+    <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_7X_1Q-EtEfG_PtrsnBMzrw" diagramKindId="org.eclipse.papyrus.uml.diagram.class">
+      <owner xmi:type="uml:Model" href="Task3b.uml#_1jPoYOEtEfG_PtrsnBMzrw"/>
+    </styles>
+    <element xmi:type="uml:Model" href="Task3b.uml#_1jPoYOEtEfG_PtrsnBMzrw"/>
+  </notation:Diagram>
+  <notation:Diagram xmi:id="_KIoGcOZcEfGn--M9l0OPBA" type="PapyrusUMLActivityDiagram" name="Task3b Activity Diagram" measurementUnit="Pixel">
+    <children xmi:type="notation:Shape" xmi:id="_KIoGceZcEfGn--M9l0OPBA" type="Activity_Shape">
+      <children xmi:type="notation:DecorationNode" xmi:id="_KIoGcuZcEfGn--M9l0OPBA" type="Activity_NameLabel"/>
+      <children xmi:type="notation:DecorationNode" xmi:id="_KIoGc-ZcEfGn--M9l0OPBA" type="Activity_KeywordLabel"/>
+      <children xmi:type="notation:BasicCompartment" xmi:id="_KIoGdOZcEfGn--M9l0OPBA" type="Activity_ParameterCompartment">
+        <styles xmi:type="notation:SortingStyle" xmi:id="_KIoGdeZcEfGn--M9l0OPBA"/>
+        <styles xmi:type="notation:FilteringStyle" xmi:id="_KIoGduZcEfGn--M9l0OPBA"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KIoGd-ZcEfGn--M9l0OPBA"/>
+      </children>
+      <children xmi:type="notation:BasicCompartment" xmi:id="_KIoGeOZcEfGn--M9l0OPBA" type="Activity_PreconditionCompartment">
+        <styles xmi:type="notation:SortingStyle" xmi:id="_KIoGeeZcEfGn--M9l0OPBA"/>
+        <styles xmi:type="notation:FilteringStyle" xmi:id="_KIoGeuZcEfGn--M9l0OPBA"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KIoGe-ZcEfGn--M9l0OPBA"/>
+      </children>
+      <children xmi:type="notation:BasicCompartment" xmi:id="_KIoGfOZcEfGn--M9l0OPBA" type="Activity_PostconditionCompartment">
+        <styles xmi:type="notation:SortingStyle" xmi:id="_KIoGfeZcEfGn--M9l0OPBA"/>
+        <styles xmi:type="notation:FilteringStyle" xmi:id="_KIoGfuZcEfGn--M9l0OPBA"/>
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KIoGf-ZcEfGn--M9l0OPBA"/>
+      </children>
+      <children xmi:type="notation:BasicCompartment" xmi:id="_KIoGgOZcEfGn--M9l0OPBA" type="Activity_ActivityNodeCompartment">
+        <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KIoGgeZcEfGn--M9l0OPBA"/>
+      </children>
+      <element xmi:type="uml:Activity" href="Task3b.uml#_Jg-3oOZcEfGn--M9l0OPBA"/>
+      <layoutConstraint xmi:type="notation:Bounds" xmi:id="_KIoGguZcEfGn--M9l0OPBA"/>
+    </children>
+    <styles xmi:type="notation:StringValueStyle" xmi:id="_KIoGg-ZcEfGn--M9l0OPBA" name="diagram_compatibility_version" stringValue="1.4.0"/>
+    <styles xmi:type="notation:DiagramStyle" xmi:id="_KIoGhOZcEfGn--M9l0OPBA"/>
+    <styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_KIoGheZcEfGn--M9l0OPBA" diagramKindId="org.eclipse.papyrus.uml.diagram.activity">
+      <owner xmi:type="uml:Model" href="Task3b.uml#_1jPoYOEtEfG_PtrsnBMzrw"/>
+    </styles>
+    <element xmi:type="uml:Activity" href="Task3b.uml#_Jg-3oOZcEfGn--M9l0OPBA"/>
+  </notation:Diagram>
+</xmi:XMI>
