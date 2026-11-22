@@ -19,7 +19,7 @@ Maintenance — servicing 4.1; telemetry 4.2; work orders 4.3; cleaning 4.4
 Warden workforce — recruitment 6.1; rosters 6.2; oversight 6.3
 Billing — invoicing 7.1; damage reports 7.2; refunds 7.3
 Reporting — occupancy 8.1; utilities 8.2; SLA bottlenecks 8.3
-Numbers without a prefix refer to FR-AO.	</body>
+All numbers refer to the requirements under the Accommodation office subsystem.</body>
     </ownedComment>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_Uu0cYNIAEfGCf9WNTH_nTg" name="Upload certificates" subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
     <ownedUseCase xmi:type="uml:UseCase" xmi:id="_VdrGcNIAEfGCf9WNTH_nTg" name="Establish differential dynamic pricing " subject="_eYkaUNH_EfGCf9WNTH_nTg"/>
@@ -71,98 +71,98 @@ Numbers without a prefix refer to FR-AO.	</body>
   <packagedElement xmi:type="uml:Package" xmi:id="_7-XCcOJxEfGtBPg5Wbnmmw" name="Accommodation Office">
     <packagedElement xmi:type="uml:Package" xmi:id="_KUpykOJyEfGtBPg5Wbnmmw" name="Statutory Compliance &amp; Safety"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_2EQI4OX9EfGn--M9l0OPBA" name="Staff — Upload certificates" memberEnd="_2EQI4-X9EfGn--M9l0OPBA _2EQI5OX9EfGn--M9l0OPBA">
+  <packagedElement xmi:type="uml:Association" xmi:id="_2EQI4OX9EfGn--M9l0OPBA" name="Staff - Upload certificates" memberEnd="_2EQI4-X9EfGn--M9l0OPBA _2EQI5OX9EfGn--M9l0OPBA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_2EQI4eX9EfGn--M9l0OPBA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_2EQI4uX9EfGn--M9l0OPBA" key="nature" value="UML_Nature"/>
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_2EQI4-X9EfGn--M9l0OPBA" name="upload certificates" type="_Uu0cYNIAEfGCf9WNTH_nTg" association="_2EQI4OX9EfGn--M9l0OPBA"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_2EQI5OX9EfGn--M9l0OPBA" name="accommodation staff" type="_q8-YENHpEfGCf9WNTH_nTg" association="_2EQI4OX9EfGn--M9l0OPBA"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_E7EzMOX-EfGn--M9l0OPBA" name="Staff — Process applications" memberEnd="_E7EzM-X-EfGn--M9l0OPBA _E7EzNOX-EfGn--M9l0OPBA">
+  <packagedElement xmi:type="uml:Association" xmi:id="_E7EzMOX-EfGn--M9l0OPBA" name="Staff - Process applications" memberEnd="_E7EzM-X-EfGn--M9l0OPBA _E7EzNOX-EfGn--M9l0OPBA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_E7EzMeX-EfGn--M9l0OPBA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_E7EzMuX-EfGn--M9l0OPBA" key="nature" value="UML_Nature"/>
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_E7EzM-X-EfGn--M9l0OPBA" name="upload certificates" type="_NVvOoNIDEfGCf9WNTH_nTg" association="_E7EzMOX-EfGn--M9l0OPBA"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_E7EzNOX-EfGn--M9l0OPBA" name="accommodation staff" type="_q8-YENHpEfGCf9WNTH_nTg" association="_E7EzMOX-EfGn--M9l0OPBA"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_dYwDAOX-EfGn--M9l0OPBA" name="Staff — Define application rules" memberEnd="_dYwDA-X-EfGn--M9l0OPBA _dYwDBOX-EfGn--M9l0OPBA">
+  <packagedElement xmi:type="uml:Association" xmi:id="_dYwDAOX-EfGn--M9l0OPBA" name="Staff - Define application rules" memberEnd="_dYwDA-X-EfGn--M9l0OPBA _dYwDBOX-EfGn--M9l0OPBA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_dYwDAeX-EfGn--M9l0OPBA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_dYwDAuX-EfGn--M9l0OPBA" key="nature" value="UML_Nature"/>
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_dYwDA-X-EfGn--M9l0OPBA" name="upload certificates" type="_Nk_yoNIDEfGCf9WNTH_nTg" association="_dYwDAOX-EfGn--M9l0OPBA"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_dYwDBOX-EfGn--M9l0OPBA" name="accommodation staff" type="_q8-YENHpEfGCf9WNTH_nTg" association="_dYwDAOX-EfGn--M9l0OPBA"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_itzcIOX-EfGn--M9l0OPBA" name="Staff — Manage room transfers" memberEnd="_itzcI-X-EfGn--M9l0OPBA _itzcJOX-EfGn--M9l0OPBA">
+  <packagedElement xmi:type="uml:Association" xmi:id="_itzcIOX-EfGn--M9l0OPBA" name="Staff - Manage room transfers" memberEnd="_itzcI-X-EfGn--M9l0OPBA _itzcJOX-EfGn--M9l0OPBA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_itzcIeX-EfGn--M9l0OPBA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_itzcIuX-EfGn--M9l0OPBA" key="nature" value="UML_Nature"/>
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_itzcI-X-EfGn--M9l0OPBA" name="upload certificates" type="_V3PdANIAEfGCf9WNTH_nTg" association="_itzcIOX-EfGn--M9l0OPBA"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_itzcJOX-EfGn--M9l0OPBA" name="accommodation staff" type="_q8-YENHpEfGCf9WNTH_nTg" association="_itzcIOX-EfGn--M9l0OPBA"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_mFLAkOX-EfGn--M9l0OPBA" name="Staff — Review allocations" memberEnd="_mFLAk-X-EfGn--M9l0OPBA _mFLAlOX-EfGn--M9l0OPBA">
+  <packagedElement xmi:type="uml:Association" xmi:id="_mFLAkOX-EfGn--M9l0OPBA" name="Staff - Review allocations" memberEnd="_mFLAk-X-EfGn--M9l0OPBA _mFLAlOX-EfGn--M9l0OPBA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_mFLAkeX-EfGn--M9l0OPBA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_mFLAkuX-EfGn--M9l0OPBA" key="nature" value="UML_Nature"/>
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_mFLAk-X-EfGn--M9l0OPBA" name="upload certificates" type="_UM0s0OIKEfGtBPg5Wbnmmw" association="_mFLAkOX-EfGn--M9l0OPBA"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_mFLAlOX-EfGn--M9l0OPBA" name="accommodation staff" type="_q8-YENHpEfGCf9WNTH_nTg" association="_mFLAkOX-EfGn--M9l0OPBA"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_sTI-sOX-EfGn--M9l0OPBA" name="Staff — Archive certificates" memberEnd="_sTI-s-X-EfGn--M9l0OPBA _sTI-tOX-EfGn--M9l0OPBA">
+  <packagedElement xmi:type="uml:Association" xmi:id="_sTI-sOX-EfGn--M9l0OPBA" name="Staff - Archive certificates" memberEnd="_sTI-s-X-EfGn--M9l0OPBA _sTI-tOX-EfGn--M9l0OPBA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_sTI-seX-EfGn--M9l0OPBA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_sTI-suX-EfGn--M9l0OPBA" key="nature" value="UML_Nature"/>
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_sTI-s-X-EfGn--M9l0OPBA" name="upload certificates" type="_NyW5MNIDEfGCf9WNTH_nTg" association="_sTI-sOX-EfGn--M9l0OPBA"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_sTI-tOX-EfGn--M9l0OPBA" name="accommodation staff" type="_q8-YENHpEfGCf9WNTH_nTg" association="_sTI-sOX-EfGn--M9l0OPBA"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_vq0FIOX-EfGn--M9l0OPBA" name="Staff — Set room pricing" memberEnd="_vq0FI-X-EfGn--M9l0OPBA _vq0FJOX-EfGn--M9l0OPBA">
+  <packagedElement xmi:type="uml:Association" xmi:id="_vq0FIOX-EfGn--M9l0OPBA" name="Staff - Set room pricing" memberEnd="_vq0FI-X-EfGn--M9l0OPBA _vq0FJOX-EfGn--M9l0OPBA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_vq0FIeX-EfGn--M9l0OPBA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_vq0FIuX-EfGn--M9l0OPBA" key="nature" value="UML_Nature"/>
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_vq0FI-X-EfGn--M9l0OPBA" name="upload certificates" type="_VdrGcNIAEfGCf9WNTH_nTg" association="_vq0FIOX-EfGn--M9l0OPBA"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_vq0FJOX-EfGn--M9l0OPBA" name="accommodation staff" type="_q8-YENHpEfGCf9WNTH_nTg" association="_vq0FIOX-EfGn--M9l0OPBA"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_z_eYQOX-EfGn--M9l0OPBA" name="Staff — Set up room inventory" memberEnd="_z_eYQ-X-EfGn--M9l0OPBA _z_eYROX-EfGn--M9l0OPBA">
+  <packagedElement xmi:type="uml:Association" xmi:id="_z_eYQOX-EfGn--M9l0OPBA" name="Staff - Set up room inventory" memberEnd="_z_eYQ-X-EfGn--M9l0OPBA _z_eYROX-EfGn--M9l0OPBA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_z_eYQeX-EfGn--M9l0OPBA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_z_eYQuX-EfGn--M9l0OPBA" key="nature" value="UML_Nature"/>
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_z_eYQ-X-EfGn--M9l0OPBA" name="upload certificates" type="_AoHI4OJ_EfGqh7Hp8ZPOxw" association="_z_eYQOX-EfGn--M9l0OPBA"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_z_eYROX-EfGn--M9l0OPBA" name="accommodation staff" type="_q8-YENHpEfGCf9WNTH_nTg" association="_z_eYQOX-EfGn--M9l0OPBA"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_3TxakOX-EfGn--M9l0OPBA" name="Staff — Manage disciplinary cases" memberEnd="_3Txak-X-EfGn--M9l0OPBA _3TxalOX-EfGn--M9l0OPBA">
+  <packagedElement xmi:type="uml:Association" xmi:id="_3TxakOX-EfGn--M9l0OPBA" name="Staff - Manage disciplinary cases" memberEnd="_3Txak-X-EfGn--M9l0OPBA _3TxalOX-EfGn--M9l0OPBA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_3TxakeX-EfGn--M9l0OPBA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_3TxakuX-EfGn--M9l0OPBA" key="nature" value="UML_Nature"/>
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_3Txak-X-EfGn--M9l0OPBA" name="upload certificates" type="_BQAPUOJ_EfGqh7Hp8ZPOxw" association="_3TxakOX-EfGn--M9l0OPBA"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_3TxalOX-EfGn--M9l0OPBA" name="accommodation staff" type="_q8-YENHpEfGCf9WNTH_nTg" association="_3TxakOX-EfGn--M9l0OPBA"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_8vSBAOX-EfGn--M9l0OPBA" name="Staff — Manage warden recruitment" memberEnd="_8vSBA-X-EfGn--M9l0OPBA _8vSBBOX-EfGn--M9l0OPBA">
+  <packagedElement xmi:type="uml:Association" xmi:id="_8vSBAOX-EfGn--M9l0OPBA" name="Staff - Manage warden recruitment" memberEnd="_8vSBA-X-EfGn--M9l0OPBA _8vSBBOX-EfGn--M9l0OPBA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_8vSBAeX-EfGn--M9l0OPBA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_8vSBAuX-EfGn--M9l0OPBA" key="nature" value="UML_Nature"/>
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_8vSBA-X-EfGn--M9l0OPBA" name="upload certificates" type="_a2bBIOKFEfGqh7Hp8ZPOxw" association="_8vSBAOX-EfGn--M9l0OPBA"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_8vSBBOX-EfGn--M9l0OPBA" name="accommodation staff" type="_q8-YENHpEfGCf9WNTH_nTg" association="_8vSBAOX-EfGn--M9l0OPBA"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_AH3GYOX_EfGn--M9l0OPBA" name="Staff — Schedule duty rosters" memberEnd="_AH3GY-X_EfGn--M9l0OPBA _AH3GZOX_EfGn--M9l0OPBA">
+  <packagedElement xmi:type="uml:Association" xmi:id="_AH3GYOX_EfGn--M9l0OPBA" name="Staff - Schedule duty rosters" memberEnd="_AH3GY-X_EfGn--M9l0OPBA _AH3GZOX_EfGn--M9l0OPBA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_AH3GYeX_EfGn--M9l0OPBA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_AH3GYuX_EfGn--M9l0OPBA" key="nature" value="UML_Nature"/>
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_AH3GY-X_EfGn--M9l0OPBA" name="upload certificates" type="_uHl6YOKGEfGqh7Hp8ZPOxw" association="_AH3GYOX_EfGn--M9l0OPBA"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_AH3GZOX_EfGn--M9l0OPBA" name="accommodation staff" type="_q8-YENHpEfGCf9WNTH_nTg" association="_AH3GYOX_EfGn--M9l0OPBA"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_EtChwOX_EfGn--M9l0OPBA" name="Staff — Oversee warden performance" memberEnd="_EtChw-X_EfGn--M9l0OPBA _EtChxOX_EfGn--M9l0OPBA">
+  <packagedElement xmi:type="uml:Association" xmi:id="_EtChwOX_EfGn--M9l0OPBA" name="Staff - Oversee warden performance" memberEnd="_EtChw-X_EfGn--M9l0OPBA _EtChxOX_EfGn--M9l0OPBA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_EtChweX_EfGn--M9l0OPBA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_EtChwuX_EfGn--M9l0OPBA" key="nature" value="UML_Nature"/>
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_EtChw-X_EfGn--M9l0OPBA" name="upload certificates" type="_LZE3cOKHEfGqh7Hp8ZPOxw" association="_EtChwOX_EfGn--M9l0OPBA"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_EtChxOX_EfGn--M9l0OPBA" name="accommodation staff" type="_q8-YENHpEfGCf9WNTH_nTg" association="_EtChwOX_EfGn--M9l0OPBA"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_IDzpQOX_EfGn--M9l0OPBA" name="Staff — Review damage reports" memberEnd="_ID0QUuX_EfGn--M9l0OPBA _ID0QU-X_EfGn--M9l0OPBA">
+  <packagedElement xmi:type="uml:Association" xmi:id="_IDzpQOX_EfGn--M9l0OPBA" name="Staff - Review damage reports" memberEnd="_ID0QUuX_EfGn--M9l0OPBA _ID0QU-X_EfGn--M9l0OPBA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_ID0QUOX_EfGn--M9l0OPBA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_ID0QUeX_EfGn--M9l0OPBA" key="nature" value="UML_Nature"/>
     </eAnnotations>
     <ownedEnd xmi:type="uml:Property" xmi:id="_ID0QUuX_EfGn--M9l0OPBA" name="upload certificates" type="_68f-AOKLEfGqh7Hp8ZPOxw" association="_IDzpQOX_EfGn--M9l0OPBA"/>
     <ownedEnd xmi:type="uml:Property" xmi:id="_ID0QU-X_EfGn--M9l0OPBA" name="accommodation staff" type="_q8-YENHpEfGCf9WNTH_nTg" association="_IDzpQOX_EfGn--M9l0OPBA"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Association" xmi:id="_QCnS4OX_EfGn--M9l0OPBA" name="Staff — Track servicing schedules" memberEnd="_QCnS4-X_EfGn--M9l0OPBA _QCnS5OX_EfGn--M9l0OPBA">
+  <packagedElement xmi:type="uml:Association" xmi:id="_QCnS4OX_EfGn--M9l0OPBA" name="Staff - Track servicing schedules" memberEnd="_QCnS4-X_EfGn--M9l0OPBA _QCnS5OX_EfGn--M9l0OPBA">
     <eAnnotations xmi:type="ecore:EAnnotation" xmi:id="_QCnS4eX_EfGn--M9l0OPBA" source="org.eclipse.papyrus">
       <details xmi:type="ecore:EStringToStringMapEntry" xmi:id="_QCnS4uX_EfGn--M9l0OPBA" key="nature" value="UML_Nature"/>
     </eAnnotations>

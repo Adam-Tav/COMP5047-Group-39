@@ -3,31 +3,72 @@
   <packageImport xmi:type="uml:PackageImport" xmi:id="_1lQakOEtEfG_PtrsnBMzrw">
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
-  <packagedElement xmi:type="uml:Activity" xmi:id="_Jg-3oOZcEfGn--M9l0OPBA" name="Uploading a certificate" node="_7nWjcOZdEfGn--M9l0OPBA _44ZjsOZ6EfGn--M9l0OPBA _OB-lgOZ7EfGn--M9l0OPBA _jxRjgOZ7EfGn--M9l0OPBA _TdqqwOZ-EfGn--M9l0OPBA" group="_5GRGwOZdEfGn--M9l0OPBA __qj6MOZdEfGn--M9l0OPBA">
+  <packagedElement xmi:type="uml:Activity" xmi:id="_Jg-3oOZcEfGn--M9l0OPBA" name="Uploading a certificate" node="_7nWjcOZdEfGn--M9l0OPBA _44ZjsOZ6EfGn--M9l0OPBA _OB-lgOZ7EfGn--M9l0OPBA _jxRjgOZ7EfGn--M9l0OPBA _MsE2oOaIEfGn--M9l0OPBA _5VwH4OaXEfGn--M9l0OPBA _WvlIoOaYEfGn--M9l0OPBA __Bi7IOaZEfGn--M9l0OPBA __UuV0OaZEfGn--M9l0OPBA __fe0UOaZEfGn--M9l0OPBA _ndatAOaaEfGn--M9l0OPBA _oGA-EOaaEfGn--M9l0OPBA _-pIlsOaaEfGn--M9l0OPBA _Evs7UOabEfGn--M9l0OPBA _PIHgoOabEfGn--M9l0OPBA _8-U-0OacEfGn--M9l0OPBA _my3MwOadEfGn--M9l0OPBA _xui3MOadEfGn--M9l0OPBA _OizswOaeEfGn--M9l0OPBA _Cgk0gOafEfGn--M9l0OPBA _4-VMwOafEfGn--M9l0OPBA" group="__qj6MOZdEfGn--M9l0OPBA _5GRGwOZdEfGn--M9l0OPBA">
     <edge xmi:type="uml:ControlFlow" xmi:id="__CzQcOZ6EfGn--M9l0OPBA" inPartition="_5GRGwOZdEfGn--M9l0OPBA" target="_44ZjsOZ6EfGn--M9l0OPBA" source="_7nWjcOZdEfGn--M9l0OPBA"/>
     <edge xmi:type="uml:ControlFlow" xmi:id="_PFcNoOZ7EfGn--M9l0OPBA" inPartition="_5GRGwOZdEfGn--M9l0OPBA" target="_OB-lgOZ7EfGn--M9l0OPBA" source="_44ZjsOZ6EfGn--M9l0OPBA"/>
-    <edge xmi:type="uml:ObjectFlow" xmi:id="_AjnwsOaAEfGn--M9l0OPBA" target="_Ajpl4OaAEfGn--M9l0OPBA" source="_jxRjgOZ7EfGn--M9l0OPBA">
-      <guard xmi:type="uml:LiteralBoolean" xmi:id="_Ajw6oOaAEfGn--M9l0OPBA" value="true"/>
-      <weight xmi:type="uml:LiteralInteger" xmi:id="_AjxhsOaAEfGn--M9l0OPBA" value="1"/>
-    </edge>
     <edge xmi:type="uml:ObjectFlow" xmi:id="_yTJp0OaBEfGn--M9l0OPBA" inPartition="_5GRGwOZdEfGn--M9l0OPBA" target="_jxRjgOZ7EfGn--M9l0OPBA" source="_lNsMQOZ9EfGn--M9l0OPBA">
       <guard xmi:type="uml:LiteralBoolean" xmi:id="_yTTa0OaBEfGn--M9l0OPBA" value="true"/>
       <weight xmi:type="uml:LiteralInteger" xmi:id="_yTTa0eaBEfGn--M9l0OPBA" value="1"/>
     </edge>
-    <group xmi:type="uml:ActivityPartition" xmi:id="_5GRGwOZdEfGn--M9l0OPBA" name="Compliance officer" node="_7nWjcOZdEfGn--M9l0OPBA _44ZjsOZ6EfGn--M9l0OPBA _OB-lgOZ7EfGn--M9l0OPBA _jxRjgOZ7EfGn--M9l0OPBA _lNsMQOZ9EfGn--M9l0OPBA" edge="__CzQcOZ6EfGn--M9l0OPBA _PFcNoOZ7EfGn--M9l0OPBA _yTJp0OaBEfGn--M9l0OPBA"/>
-    <group xmi:type="uml:ActivityPartition" xmi:id="__qj6MOZdEfGn--M9l0OPBA" name="Compliance registry"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_BPttwOaYEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA" target="_5VwH4OaXEfGn--M9l0OPBA" source="_MsE2oOaIEfGn--M9l0OPBA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_jGFyUOaYEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA" target="_WvlIoOaYEfGn--M9l0OPBA" source="_5VwH4OaXEfGn--M9l0OPBA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_G047oOaaEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA" target="__fe0UOaZEfGn--M9l0OPBA" source="_5VwH4OaXEfGn--M9l0OPBA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_ud2C0OaaEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA" target="__Bi7IOaZEfGn--M9l0OPBA" source="_ndatAOaaEfGn--M9l0OPBA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_1MJt4OaaEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA" target="_ndatAOaaEfGn--M9l0OPBA" source="__fe0UOaZEfGn--M9l0OPBA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_1sv5gOaaEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA" target="_PIHgoOabEfGn--M9l0OPBA" source="_ndatAOaaEfGn--M9l0OPBA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_Y069IOabEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA" target="__UuV0OaZEfGn--M9l0OPBA" source="_PIHgoOabEfGn--M9l0OPBA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_80QSQOabEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA" target="_oGA-EOaaEfGn--M9l0OPBA" source="__UuV0OaZEfGn--M9l0OPBA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_I3PjAOacEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA" target="_-pIlsOaaEfGn--M9l0OPBA" source="_oGA-EOaaEfGn--M9l0OPBA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_DC5JUOadEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA" target="_8-U-0OacEfGn--M9l0OPBA" source="_oGA-EOaaEfGn--M9l0OPBA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_2TjTcOadEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA" target="_xui3MOadEfGn--M9l0OPBA" source="_8-U-0OacEfGn--M9l0OPBA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_22mWIOadEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA" target="_my3MwOadEfGn--M9l0OPBA" source="_xui3MOadEfGn--M9l0OPBA"/>
+    <edge xmi:type="uml:ObjectFlow" xmi:id="_BWyXYOaeEfGn--M9l0OPBA" target="_BW2o0OaeEfGn--M9l0OPBA" source="_jxRjgOZ7EfGn--M9l0OPBA">
+      <guard xmi:type="uml:LiteralBoolean" xmi:id="_BXBA4OaeEfGn--M9l0OPBA" value="true"/>
+      <weight xmi:type="uml:LiteralInteger" xmi:id="_BXBA4eaeEfGn--M9l0OPBA" value="1"/>
+    </edge>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_SZOksOaeEfGn--M9l0OPBA" target="_OizswOaeEfGn--M9l0OPBA" source="_my3MwOadEfGn--M9l0OPBA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_FXsLkOafEfGn--M9l0OPBA" target="_Cgk0gOafEfGn--M9l0OPBA" source="_WvlIoOaYEfGn--M9l0OPBA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_JPZc8OafEfGn--M9l0OPBA" target="_Cgk0gOafEfGn--M9l0OPBA" source="__Bi7IOaZEfGn--M9l0OPBA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_RJMDsOafEfGn--M9l0OPBA" target="_Cgk0gOafEfGn--M9l0OPBA" source="_-pIlsOaaEfGn--M9l0OPBA"/>
+    <edge xmi:type="uml:ControlFlow" xmi:id="_9foNsOafEfGn--M9l0OPBA" target="_4-VMwOafEfGn--M9l0OPBA" source="_OizswOaeEfGn--M9l0OPBA"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="_5GRGwOZdEfGn--M9l0OPBA" name="Compliance officer" node="_7nWjcOZdEfGn--M9l0OPBA _44ZjsOZ6EfGn--M9l0OPBA _OB-lgOZ7EfGn--M9l0OPBA _jxRjgOZ7EfGn--M9l0OPBA _lNsMQOZ9EfGn--M9l0OPBA _OizswOaeEfGn--M9l0OPBA" edge="__CzQcOZ6EfGn--M9l0OPBA _PFcNoOZ7EfGn--M9l0OPBA _yTJp0OaBEfGn--M9l0OPBA"/>
+    <group xmi:type="uml:ActivityPartition" xmi:id="__qj6MOZdEfGn--M9l0OPBA" name="Compliance registry" node="_MsE2oOaIEfGn--M9l0OPBA _5VwH4OaXEfGn--M9l0OPBA _WvlIoOaYEfGn--M9l0OPBA __Bi7IOaZEfGn--M9l0OPBA __UuV0OaZEfGn--M9l0OPBA __fe0UOaZEfGn--M9l0OPBA _ndatAOaaEfGn--M9l0OPBA _oGA-EOaaEfGn--M9l0OPBA _-pIlsOaaEfGn--M9l0OPBA _Evs7UOabEfGn--M9l0OPBA _PIHgoOabEfGn--M9l0OPBA _8-U-0OacEfGn--M9l0OPBA _my3MwOadEfGn--M9l0OPBA _xui3MOadEfGn--M9l0OPBA" edge="_BPttwOaYEfGn--M9l0OPBA _jGFyUOaYEfGn--M9l0OPBA _G047oOaaEfGn--M9l0OPBA _ud2C0OaaEfGn--M9l0OPBA _1MJt4OaaEfGn--M9l0OPBA _1sv5gOaaEfGn--M9l0OPBA _Y069IOabEfGn--M9l0OPBA _80QSQOabEfGn--M9l0OPBA _I3PjAOacEfGn--M9l0OPBA _DC5JUOadEfGn--M9l0OPBA _2TjTcOadEfGn--M9l0OPBA _22mWIOadEfGn--M9l0OPBA"/>
     <node xmi:type="uml:InitialNode" xmi:id="_7nWjcOZdEfGn--M9l0OPBA" name="" outgoing="__CzQcOZ6EfGn--M9l0OPBA" inPartition="_5GRGwOZdEfGn--M9l0OPBA"/>
-    <node xmi:type="uml:CreateObjectAction" xmi:id="_44ZjsOZ6EfGn--M9l0OPBA" name="Go to certificate upoad form" incoming="__CzQcOZ6EfGn--M9l0OPBA" outgoing="_PFcNoOZ7EfGn--M9l0OPBA" inPartition="_5GRGwOZdEfGn--M9l0OPBA"/>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_44ZjsOZ6EfGn--M9l0OPBA" name="Go to certificate upload form" incoming="__CzQcOZ6EfGn--M9l0OPBA" outgoing="_PFcNoOZ7EfGn--M9l0OPBA" inPartition="_5GRGwOZdEfGn--M9l0OPBA"/>
     <node xmi:type="uml:CreateObjectAction" xmi:id="_OB-lgOZ7EfGn--M9l0OPBA" name="Select PDF, specify certificate metadata" incoming="_PFcNoOZ7EfGn--M9l0OPBA" inPartition="_5GRGwOZdEfGn--M9l0OPBA">
       <result xmi:type="uml:OutputPin" xmi:id="_lNsMQOZ9EfGn--M9l0OPBA" name="Certificate data" outgoing="_yTJp0OaBEfGn--M9l0OPBA" inPartition="_5GRGwOZdEfGn--M9l0OPBA"/>
     </node>
-    <node xmi:type="uml:CentralBufferNode" xmi:id="_jxRjgOZ7EfGn--M9l0OPBA" name="Submitted certificate data " incoming="_yTJp0OaBEfGn--M9l0OPBA" outgoing="_AjnwsOaAEfGn--M9l0OPBA" inPartition="_5GRGwOZdEfGn--M9l0OPBA">
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_jxRjgOZ7EfGn--M9l0OPBA" name="Submitted certificate data " incoming="_yTJp0OaBEfGn--M9l0OPBA" outgoing="_BWyXYOaeEfGn--M9l0OPBA" inPartition="_5GRGwOZdEfGn--M9l0OPBA">
       <upperBound xmi:type="uml:LiteralInteger" xmi:id="_jxSKkOZ7EfGn--M9l0OPBA" value="1"/>
     </node>
-    <node xmi:type="uml:OpaqueAction" xmi:id="_TdqqwOZ-EfGn--M9l0OPBA" name="Validate Certificate Data">
-      <inputValue xmi:type="uml:InputPin" xmi:id="_Ajpl4OaAEfGn--M9l0OPBA" name="" incoming="_AjnwsOaAEfGn--M9l0OPBA">
-        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_AjqM8OaAEfGn--M9l0OPBA" value="1"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_MsE2oOaIEfGn--M9l0OPBA" name="Check authentication status, verify upload permissions" outgoing="_BPttwOaYEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_5VwH4OaXEfGn--M9l0OPBA" name="Is the user authorized to upload?" incoming="_BPttwOaYEfGn--M9l0OPBA" outgoing="_jGFyUOaYEfGn--M9l0OPBA _G047oOaaEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_WvlIoOaYEfGn--M9l0OPBA" name="Reject the request, audit this request" incoming="_jGFyUOaYEfGn--M9l0OPBA" outgoing="_FXsLkOafEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="__Bi7IOaZEfGn--M9l0OPBA" name="Throw error, return file or metadata error message" incoming="_ud2C0OaaEfGn--M9l0OPBA" outgoing="_JPZc8OafEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="__UuV0OaZEfGn--M9l0OPBA" name="SHA256 calculation and storing of certificate record" incoming="_Y069IOabEfGn--M9l0OPBA" outgoing="_80QSQOabEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="__fe0UOaZEfGn--M9l0OPBA" name="Validate certificate file and its metadata" incoming="_G047oOaaEfGn--M9l0OPBA" outgoing="_1MJt4OaaEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA">
+      <inputValue xmi:type="uml:InputPin" xmi:id="_BW2o0OaeEfGn--M9l0OPBA" name="" incoming="_BWyXYOaeEfGn--M9l0OPBA">
+        <upperBound xmi:type="uml:LiteralInteger" xmi:id="_BW4eAOaeEfGn--M9l0OPBA" value="1"/>
       </inputValue>
     </node>
+    <node xmi:type="uml:DecisionNode" xmi:id="_ndatAOaaEfGn--M9l0OPBA" name="Is the certificate file valid?" incoming="_1MJt4OaaEfGn--M9l0OPBA" outgoing="_ud2C0OaaEfGn--M9l0OPBA _1sv5gOaaEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA"/>
+    <node xmi:type="uml:DecisionNode" xmi:id="_oGA-EOaaEfGn--M9l0OPBA" name="Try storing file, is it successful?" incoming="_80QSQOabEfGn--M9l0OPBA" outgoing="_I3PjAOacEfGn--M9l0OPBA _DC5JUOadEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA"/>
+    <node xmi:type="uml:CreateObjectAction" xmi:id="_-pIlsOaaEfGn--M9l0OPBA" name="Storage error, show error message" incoming="_I3PjAOacEfGn--M9l0OPBA" outgoing="_RJMDsOafEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA"/>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_Evs7UOabEfGn--M9l0OPBA" name="Submitted certificate data " inPartition="__qj6MOZdEfGn--M9l0OPBA">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_Evs7UeabEfGn--M9l0OPBA" value="1"/>
+    </node>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_PIHgoOabEfGn--M9l0OPBA" name="Validated certificate (correct metadata and PDF)" incoming="_1sv5gOaaEfGn--M9l0OPBA" outgoing="_Y069IOabEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_PIIHsOabEfGn--M9l0OPBA" value="1"/>
+    </node>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_8-U-0OacEfGn--M9l0OPBA" name="Stored PDF with its SHA256 hash, and metadata." incoming="_DC5JUOadEfGn--M9l0OPBA" outgoing="_2TjTcOadEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_8-Vl4OacEfGn--M9l0OPBA" value="1"/>
+    </node>
+    <node xmi:type="uml:CentralBufferNode" xmi:id="_my3MwOadEfGn--M9l0OPBA" name="Return upload confirmation and certificate ID uploaded." incoming="_22mWIOadEfGn--M9l0OPBA" outgoing="_SZOksOaeEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA">
+      <upperBound xmi:type="uml:LiteralInteger" xmi:id="_my3MweadEfGn--M9l0OPBA" value="1"/>
+    </node>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_xui3MOadEfGn--M9l0OPBA" name="Write audit log for successful certificate upload." incoming="_2TjTcOadEfGn--M9l0OPBA" outgoing="_22mWIOadEfGn--M9l0OPBA" inPartition="__qj6MOZdEfGn--M9l0OPBA"/>
+    <node xmi:type="uml:OpaqueAction" xmi:id="_OizswOaeEfGn--M9l0OPBA" name="Display successful certificate upload" incoming="_SZOksOaeEfGn--M9l0OPBA" outgoing="_9foNsOafEfGn--M9l0OPBA" inPartition="_5GRGwOZdEfGn--M9l0OPBA"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_Cgk0gOafEfGn--M9l0OPBA" name="Upload attempt ends" incoming="_FXsLkOafEfGn--M9l0OPBA _JPZc8OafEfGn--M9l0OPBA _RJMDsOafEfGn--M9l0OPBA"/>
+    <node xmi:type="uml:ActivityFinalNode" xmi:id="_4-VMwOafEfGn--M9l0OPBA" name="Upload successful" incoming="_9foNsOafEfGn--M9l0OPBA"/>
   </packagedElement>
 </uml:Model>
