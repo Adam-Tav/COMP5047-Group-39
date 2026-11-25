@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <viewpoint:DAnalysis xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description" uid="_xYOrUN0NEfGoK6wZ9z8cYA" selectedViews="_xYysAN0NEfGoK6wZ9z8cYA _xY7O4N0NEfGoK6wZ9z8cYA _xZAHYN0NEfGoK6wZ9z8cYA _xZX60N0NEfGoK6wZ9z8cYA _xZhEwN0NEfGoK6wZ9z8cYA _xZkvIN0NEfGoK6wZ9z8cYA _xZpAkN0NEfGoK6wZ9z8cYA _xZsD4N0NEfGoK6wZ9z8cYA _xZvuQN0NEfGoK6wZ9z8cYA _xZ5fQN0NEfGoK6wZ9z8cYA _xZ-XwN0NEfGoK6wZ9z8cYA" version="15.4.1.202403191723">
-  <semanticResources>Task4.uml</semanticResources>
+  <semanticResources>Task4a.uml</semanticResources>
   <ownedViews xmi:type="viewpoint:DView" uid="_xYysAN0NEfGoK6wZ9z8cYA">
     <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/org.eclipse.papyrus.sirius.properties.uml/description/umlProperties.odesign#//@ownedViewpoints[name='UmlProperties']"/>
   </ownedViews>
