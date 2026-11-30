@@ -4,15 +4,14 @@
     <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
   </packageImport>
   <packagedElement xmi:type="uml:Component" xmi:id="_XcAJwOkJEfGc9pE_IdC2-g" name="Accommodation web portal">
-    <packagedElement xmi:type="uml:Dependency" xmi:id="_62QCgOxDEfG-reQ70Ywsjg" client="_XcAJwOkJEfGc9pE_IdC2-g" supplier="_XxxlcOkJEfGc9pE_IdC2-g"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_rFJlAOy2EfG-reQ70Ywsjg" client="_XcAJwOkJEfGc9pE_IdC2-g" supplier="_abLiEOy2EfG-reQ70Ywsjg"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Component" xmi:id="_XombUOkJEfGc9pE_IdC2-g" name="Compliance service">
     <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_iQIT0OywEfG-reQ70Ywsjg" client="_XombUOkJEfGc9pE_IdC2-g" supplier="_YtOaMOywEfG-reQ70Ywsjg" contract="_YtOaMOywEfG-reQ70Ywsjg"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Component" xmi:id="_XxxlcOkJEfGc9pE_IdC2-g" name="API gateway">
-    <packagedElement xmi:type="uml:Dependency" xmi:id="_7YmhoOxDEfG-reQ70Ywsjg" client="_XxxlcOkJEfGc9pE_IdC2-g" supplier="_XombUOkJEfGc9pE_IdC2-g"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_gkfpsOy2EfG-reQ70Ywsjg" name="&lt;Usage> IAccommodation" client="_XxxlcOkJEfGc9pE_IdC2-g" supplier="_abLiEOy2EfG-reQ70Ywsjg" contract="_abLiEOy2EfG-reQ70Ywsjg"/>
     <packagedElement xmi:type="uml:Usage" xmi:id="_lNIiYOyuEfG-reQ70Ywsjg" client="_XxxlcOkJEfGc9pE_IdC2-g" supplier="_vOuOAOysEfG-reQ70Ywsjg"/>
-    <packagedElement xmi:type="uml:Dependency" xmi:id="_ON-pkOyvEfG-reQ70Ywsjg" client="_XxxlcOkJEfGc9pE_IdC2-g" supplier="_D6fccOw_EfG-reQ70Ywsjg"/>
     <packagedElement xmi:type="uml:Usage" xmi:id="_ImxekOyxEfG-reQ70Ywsjg" client="_XxxlcOkJEfGc9pE_IdC2-g" supplier="_YtOaMOywEfG-reQ70Ywsjg"/>
     <packagedElement xmi:type="uml:Usage" xmi:id="_LYFIkOyxEfG-reQ70Ywsjg" client="_XxxlcOkJEfGc9pE_IdC2-g" supplier="_abtVQOywEfG-reQ70Ywsjg"/>
     <packagedElement xmi:type="uml:Usage" xmi:id="_MMSMsOyxEfG-reQ70Ywsjg" client="_XxxlcOkJEfGc9pE_IdC2-g" supplier="_a5xxUOywEfG-reQ70Ywsjg"/>
@@ -50,4 +49,5 @@
   <packagedElement xmi:type="uml:Interface" xmi:id="_b2Ir4OywEfG-reQ70Ywsjg" name="IBusinessIntelligence"/>
   <packagedElement xmi:type="uml:Interface" xmi:id="_cTvN4OywEfG-reQ70Ywsjg" name="IEstateMaintenance"/>
   <packagedElement xmi:type="uml:Interface" xmi:id="_cxF4QOywEfG-reQ70Ywsjg" name="IBillingFinesDeposits"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_abLiEOy2EfG-reQ70Ywsjg" name="IAccommodationAPI"/>
 </uml:Model>
