@@ -1,0 +1,190 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<notation:Diagram xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ecore="http://www.eclipse.org/emf/2002/Ecore" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/papyrus/infra/gmfdiag/style" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_t5b_diagram" type="PapyrusUMLSequenceDiagram" name="Compliance Service Sequence Diagram" measurementUnit="Pixel">
+<children xmi:type="notation:Shape" xmi:id="_t5b_sd" type="Interaction_Shape">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x180" type="Interaction_NameLabel"/>
+<children xmi:type="notation:BasicCompartment" xmi:id="_t5b_x181" type="Interaction_SubfragmentCompartment">
+<children xmi:type="notation:Shape" xmi:id="_t5b_x146" type="CombinedFragment_Shape">
+<children xmi:type="notation:BasicCompartment" xmi:id="_t5b_x147" type="CombinedFragment_SubfragmentCompartment">
+<children xmi:type="notation:Shape" xmi:id="_t5b_x148" type="InteractionOperand_Shape"><children xmi:type="notation:DecorationNode" xmi:id="_t5b_x149" type="InteractionOperand_Guard"><element xmi:type="uml:InteractionConstraint" href="19373853-Task5b.uml#_t5b_guard3"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x150" x="5" y="5"/></children><element xmi:type="uml:InteractionOperand" href="19373853-Task5b.uml#_t5b_operand2"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x151" width="975" height="264"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_x152" type="InteractionOperand_Shape"><children xmi:type="notation:DecorationNode" xmi:id="_t5b_x153" type="InteractionOperand_Guard"><element xmi:type="uml:InteractionConstraint" href="19373853-Task5b.uml#_t5b_guard43"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x154" x="5" y="5"/></children><element xmi:type="uml:InteractionOperand" href="19373853-Task5b.uml#_t5b_operand42"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x155" width="975" height="136"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_x156" type="InteractionOperand_Shape"><children xmi:type="notation:DecorationNode" xmi:id="_t5b_x157" type="InteractionOperand_Guard"><element xmi:type="uml:InteractionConstraint" href="19373853-Task5b.uml#_t5b_guard58"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x158" x="5" y="5"/></children><element xmi:type="uml:InteractionOperand" href="19373853-Task5b.uml#_t5b_operand57"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x159" width="975" height="140"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_x160" type="InteractionOperand_Shape"><children xmi:type="notation:DecorationNode" xmi:id="_t5b_x161" type="InteractionOperand_Guard"><element xmi:type="uml:InteractionConstraint" href="19373853-Task5b.uml#_t5b_guard73"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x162" x="5" y="5"/></children><element xmi:type="uml:InteractionOperand" href="19373853-Task5b.uml#_t5b_operand72"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x163" width="975" height="140"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_x164" type="InteractionOperand_Shape"><children xmi:type="notation:DecorationNode" xmi:id="_t5b_x165" type="InteractionOperand_Guard"><element xmi:type="uml:InteractionConstraint" href="19373853-Task5b.uml#_t5b_guard88"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x166" x="5" y="5"/></children><element xmi:type="uml:InteractionOperand" href="19373853-Task5b.uml#_t5b_operand87"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x167" width="975" height="180"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_x168" type="InteractionOperand_Shape"><children xmi:type="notation:DecorationNode" xmi:id="_t5b_x169" type="InteractionOperand_Guard"><element xmi:type="uml:InteractionConstraint" href="19373853-Task5b.uml#_t5b_guard106"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x170" x="5" y="5"/></children><element xmi:type="uml:InteractionOperand" href="19373853-Task5b.uml#_t5b_operand105"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x171" width="975" height="180"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_x172" type="InteractionOperand_Shape"><children xmi:type="notation:DecorationNode" xmi:id="_t5b_x173" type="InteractionOperand_Guard"><element xmi:type="uml:InteractionConstraint" href="19373853-Task5b.uml#_t5b_guard124"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x174" x="5" y="5"/></children><element xmi:type="uml:InteractionOperand" href="19373853-Task5b.uml#_t5b_operand123"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x175" width="975" height="154"/></children>
+<styles xmi:type="notation:SortingStyle" xmi:id="_t5b_x176"/><styles xmi:type="notation:FilteringStyle" xmi:id="_t5b_x177"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x178"/></children>
+<element xmi:type="uml:CombinedFragment" href="19373853-Task5b.uml#_t5b_frame1"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x179" x="10" y="79" width="975" height="1209"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_x135" type="CombinedFragment_Shape">
+<children xmi:type="notation:BasicCompartment" xmi:id="_t5b_x136" type="CombinedFragment_SubfragmentCompartment">
+<children xmi:type="notation:Shape" xmi:id="_t5b_x137" type="InteractionOperand_Shape"><children xmi:type="notation:DecorationNode" xmi:id="_t5b_x138" type="InteractionOperand_Guard"><element xmi:type="uml:InteractionConstraint" href="19373853-Task5b.uml#_t5b_guard130"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x139" x="5" y="5"/></children><element xmi:type="uml:InteractionOperand" href="19373853-Task5b.uml#_t5b_operand129"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x140" width="370" height="65"/></children>
+<styles xmi:type="notation:SortingStyle" xmi:id="_t5b_x141"/><styles xmi:type="notation:FilteringStyle" xmi:id="_t5b_x142"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x143"/></children>
+<element xmi:type="uml:CombinedFragment" href="19373853-Task5b.uml#_t5b_frame128"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x144" x="605" y="1194" width="370" height="80"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_x24" type="CombinedFragment_Shape">
+<children xmi:type="notation:BasicCompartment" xmi:id="_t5b_x25" type="CombinedFragment_SubfragmentCompartment">
+<children xmi:type="notation:Shape" xmi:id="_t5b_x26" type="InteractionOperand_Shape"><children xmi:type="notation:DecorationNode" xmi:id="_t5b_x27" type="InteractionOperand_Guard"><element xmi:type="uml:InteractionConstraint" href="19373853-Task5b.uml#_t5b_guard10"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x28" x="5" y="5"/></children><element xmi:type="uml:InteractionOperand" href="19373853-Task5b.uml#_t5b_operand9"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x29" width="478" height="105"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_x30" type="InteractionOperand_Shape"><children xmi:type="notation:DecorationNode" xmi:id="_t5b_x31" type="InteractionOperand_Guard"><element xmi:type="uml:InteractionConstraint" href="19373853-Task5b.uml#_t5b_guard19"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x32" x="5" y="5"/></children><element xmi:type="uml:InteractionOperand" href="19373853-Task5b.uml#_t5b_operand18"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x33" width="478" height="60"/></children>
+<styles xmi:type="notation:SortingStyle" xmi:id="_t5b_x34"/><styles xmi:type="notation:FilteringStyle" xmi:id="_t5b_x35"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x36"/></children>
+<element xmi:type="uml:CombinedFragment" href="19373853-Task5b.uml#_t5b_frame8"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x37" x="22" y="154" width="478" height="180"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_view_gw" type="Lifeline_Shape"><children xmi:type="notation:DecorationNode" xmi:id="_t5b_x182" type="Lifeline_NameLabel"/>
+<element xmi:type="uml:Lifeline" href="19373853-Task5b.uml#_t5b_life_gw"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x183" x="38" y="10" width="124" height="1298"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_view_svc" type="Lifeline_Shape"><children xmi:type="notation:DecorationNode" xmi:id="_t5b_x184" type="Lifeline_NameLabel"/>
+<children xmi:type="notation:Shape" xmi:id="_t5b_x39" type="BehaviorExecutionSpecification_Shape"><element xmi:type="uml:BehaviorExecutionSpecification" href="19373853-Task5b.uml#_t5b_exec7"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x40" x="52" y="130" width="20" height="204"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_x54" type="BehaviorExecutionSpecification_Shape"><element xmi:type="uml:BehaviorExecutionSpecification" href="19373853-Task5b.uml#_t5b_exec47"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x55" x="52" y="390" width="20" height="80"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_x69" type="BehaviorExecutionSpecification_Shape"><element xmi:type="uml:BehaviorExecutionSpecification" href="19373853-Task5b.uml#_t5b_exec62"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x70" x="52" y="530" width="20" height="80"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_x84" type="BehaviorExecutionSpecification_Shape"><element xmi:type="uml:BehaviorExecutionSpecification" href="19373853-Task5b.uml#_t5b_exec77"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x85" x="52" y="670" width="20" height="80"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_x102" type="BehaviorExecutionSpecification_Shape"><element xmi:type="uml:BehaviorExecutionSpecification" href="19373853-Task5b.uml#_t5b_exec92"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x103" x="52" y="810" width="20" height="120"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_x120" type="BehaviorExecutionSpecification_Shape"><element xmi:type="uml:BehaviorExecutionSpecification" href="19373853-Task5b.uml#_t5b_exec110"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x121" x="52" y="990" width="20" height="120"/></children>
+<element xmi:type="uml:Lifeline" href="19373853-Task5b.uml#_t5b_life_svc"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x185" x="228" y="10" width="124" height="1298"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_view_repo" type="Lifeline_Shape"><children xmi:type="notation:DecorationNode" xmi:id="_t5b_x186" type="Lifeline_NameLabel"/>
+<element xmi:type="uml:Lifeline" href="19373853-Task5b.uml#_t5b_life_repo"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x187" x="393" y="10" width="124" height="1298"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_view_cert" type="Lifeline_Shape"><children xmi:type="notation:DecorationNode" xmi:id="_t5b_x188" type="Lifeline_NameLabel"/>
+<element xmi:type="uml:Lifeline" href="19373853-Task5b.uml#_t5b_life_cert"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x189" x="528" y="10" width="124" height="1298"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_view_sch" type="Lifeline_Shape"><children xmi:type="notation:DecorationNode" xmi:id="_t5b_x190" type="Lifeline_NameLabel"/>
+<element xmi:type="uml:Lifeline" href="19373853-Task5b.uml#_t5b_life_sch"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x191" x="663" y="10" width="124" height="1298"/></children>
+<children xmi:type="notation:Shape" xmi:id="_t5b_view_note" type="Lifeline_Shape"><children xmi:type="notation:DecorationNode" xmi:id="_t5b_x192" type="Lifeline_NameLabel"/>
+<element xmi:type="uml:Lifeline" href="19373853-Task5b.uml#_t5b_life_note"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x193" x="853" y="10" width="124" height="1298"/></children>
+<layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x194"/></children>
+<element xmi:type="uml:Interaction" href="19373853-Task5b.uml#_t5b_interaction"/><layoutConstraint xmi:type="notation:Bounds" xmi:id="_t5b_x195" x="20" y="20" width="1000" height="1358"/></children>
+<styles xmi:type="notation:StringValueStyle" xmi:id="_t5b_x196" name="diagram_compatibility_version" stringValue="1.4.0"/>
+<styles xmi:type="notation:DiagramStyle" xmi:id="_t5b_x197"/>
+<styles xmi:type="style:PapyrusDiagramStyle" xmi:id="_t5b_x198" diagramKindId="org.eclipse.papyrus.uml.diagram.sequence"><owner xmi:type="uml:Model" href="19373853-Task5b.uml#_t5b_model"/></styles>
+<element xmi:type="uml:Interaction" href="19373853-Task5b.uml#_t5b_interaction"/>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge199" type="Message_SynchEdge" source="_t5b_view_gw" target="_t5b_view_svc">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x200" type="Message_SynchNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x201" x="1" y="-13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x202" type="Message_SynchStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x203" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x204"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg4"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x205" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x206" id="(0.5,0.10015408320493066)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x207" id="(0.5,0.10015408320493066)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge208" type="Message_SynchEdge" source="_t5b_view_svc" target="_t5b_view_repo">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x209" type="Message_SynchNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x210" x="1" y="-13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x211" type="Message_SynchStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x212" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x213"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg11"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x214" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x215" id="(0.5,0.1617873651771957)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x216" id="(0.5,0.1617873651771957)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge217" type="Message_ReplyEdge" source="_t5b_view_svc" target="_t5b_view_gw">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x218" type="Message_ReplyNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x219" x="1" y="13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x220" type="Message_ReplyStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x221" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x222"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg14"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x223" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x224" id="(0.5,0.1926040061633282)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x225" id="(0.5,0.1926040061633282)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge226" type="Message_ReplyEdge" source="_t5b_view_svc" target="_t5b_view_gw">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x227" type="Message_ReplyNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x228" x="1" y="13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x229" type="Message_ReplyStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x230" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x231"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg20"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x232" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x233" id="(0.5,0.23882896764252695)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x234" id="(0.5,0.23882896764252695)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge235" type="Message_SynchEdge" source="_t5b_view_gw" target="_t5b_view_svc">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x236" type="Message_SynchNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x237" x="1" y="-13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x238" type="Message_SynchStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x239" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x240"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg44"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x241" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x242" id="(0.5,0.300462249614792)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x243" id="(0.5,0.300462249614792)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge244" type="Message_SynchEdge" source="_t5b_view_svc" target="_t5b_view_repo">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x245" type="Message_SynchNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x246" x="1" y="-13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x247" type="Message_SynchStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x248" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x249"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg48"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x250" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x251" id="(0.5,0.3312788906009245)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x252" id="(0.5,0.3312788906009245)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge253" type="Message_ReplyEdge" source="_t5b_view_svc" target="_t5b_view_gw">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x254" type="Message_ReplyNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x255" x="1" y="13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x256" type="Message_ReplyStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x257" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x258"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg51"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x259" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x260" id="(0.5,0.362095531587057)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x261" id="(0.5,0.362095531587057)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge262" type="Message_SynchEdge" source="_t5b_view_gw" target="_t5b_view_svc">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x263" type="Message_SynchNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x264" x="1" y="-13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x265" type="Message_SynchStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x266" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x267"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg59"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x268" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x269" id="(0.5,0.4083204930662558)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x270" id="(0.5,0.4083204930662558)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge271" type="Message_SynchEdge" source="_t5b_view_svc" target="_t5b_view_repo">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x272" type="Message_SynchNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x273" x="1" y="-13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x274" type="Message_SynchStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x275" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x276"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg63"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x277" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x278" id="(0.5,0.4391371340523883)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x279" id="(0.5,0.4391371340523883)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge280" type="Message_ReplyEdge" source="_t5b_view_svc" target="_t5b_view_gw">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x281" type="Message_ReplyNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x282" x="1" y="13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x283" type="Message_ReplyStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x284" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x285"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg66"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x286" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x287" id="(0.5,0.4699537750385208)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x288" id="(0.5,0.4699537750385208)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge289" type="Message_SynchEdge" source="_t5b_view_gw" target="_t5b_view_svc">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x290" type="Message_SynchNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x291" x="1" y="-13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x292" type="Message_SynchStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x293" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x294"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg74"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x295" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x296" id="(0.5,0.5161787365177196)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x297" id="(0.5,0.5161787365177196)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge298" type="Message_SynchEdge" source="_t5b_view_svc" target="_t5b_view_repo">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x299" type="Message_SynchNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x300" x="1" y="-13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x301" type="Message_SynchStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x302" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x303"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg78"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x304" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x305" id="(0.5,0.5469953775038521)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x306" id="(0.5,0.5469953775038521)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge307" type="Message_ReplyEdge" source="_t5b_view_svc" target="_t5b_view_gw">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x308" type="Message_ReplyNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x309" x="1" y="13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x310" type="Message_ReplyStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x311" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x312"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg81"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x313" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x314" id="(0.5,0.5778120184899846)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x315" id="(0.5,0.5778120184899846)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge316" type="Message_SynchEdge" source="_t5b_view_gw" target="_t5b_view_svc">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x317" type="Message_SynchNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x318" x="1" y="-13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x319" type="Message_SynchStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x320" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x321"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg89"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x322" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x323" id="(0.5,0.6240369799691834)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x324" id="(0.5,0.6240369799691834)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge325" type="Message_SynchEdge" source="_t5b_view_svc" target="_t5b_view_repo">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x326" type="Message_SynchNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x327" x="1" y="-13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x328" type="Message_SynchStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x329" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x330"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg93"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x331" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x332" id="(0.5,0.6548536209553159)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x333" id="(0.5,0.6548536209553159)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge334" type="Message_SynchEdge" source="_t5b_view_svc" target="_t5b_view_cert">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x335" type="Message_SynchNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x336" x="-70" y="-13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x337" type="Message_SynchStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x338" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x339"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg96"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x340" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x341" id="(0.5,0.6856702619414484)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x342" id="(0.5,0.6856702619414484)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge343" type="Message_ReplyEdge" source="_t5b_view_svc" target="_t5b_view_gw">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x344" type="Message_ReplyNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x345" x="1" y="13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x346" type="Message_ReplyStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x347" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x348"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg99"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x349" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x350" id="(0.5,0.7164869029275809)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x351" id="(0.5,0.7164869029275809)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge352" type="Message_SynchEdge" source="_t5b_view_gw" target="_t5b_view_svc">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x353" type="Message_SynchNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x354" x="1" y="-13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x355" type="Message_SynchStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x356" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x357"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg107"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x358" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x359" id="(0.5,0.7627118644067796)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x360" id="(0.5,0.7627118644067796)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge361" type="Message_SynchEdge" source="_t5b_view_svc" target="_t5b_view_repo">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x362" type="Message_SynchNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x363" x="1" y="-13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x364" type="Message_SynchStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x365" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x366"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg111"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x367" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x368" id="(0.5,0.7935285053929122)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x369" id="(0.5,0.7935285053929122)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge370" type="Message_SynchEdge" source="_t5b_view_svc" target="_t5b_view_repo">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x371" type="Message_SynchNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x372" x="1" y="-13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x373" type="Message_SynchStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x374" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x375"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg114"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x376" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x377" id="(0.5,0.8243451463790447)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x378" id="(0.5,0.8243451463790447)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge379" type="Message_ReplyEdge" source="_t5b_view_svc" target="_t5b_view_gw">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x380" type="Message_ReplyNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x381" x="1" y="13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x382" type="Message_ReplyStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x383" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x384"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg117"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x385" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x386" id="(0.5,0.8551617873651772)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x387" id="(0.5,0.8551617873651772)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge388" type="Message_SynchEdge" source="_t5b_view_sch" target="_t5b_view_repo">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x389" type="Message_SynchNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x390" x="-70" y="13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x391" type="Message_SynchStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x392" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x393"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg125"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x394" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x395" id="(0.5,0.901386748844376)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x396" id="(0.5,0.901386748844376)"/></edges>
+<edges xmi:type="notation:Connector" xmi:id="_t5b_edge397" type="Message_SynchEdge" source="_t5b_view_sch" target="_t5b_view_note">
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x398" type="Message_SynchNameLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x399" x="1" y="-13"/></children>
+<children xmi:type="notation:DecorationNode" xmi:id="_t5b_x400" type="Message_SynchStereotypeLabel"><layoutConstraint xmi:type="notation:Location" xmi:id="_t5b_x401" x="1" y="-33"/></children>
+<styles xmi:type="notation:FontStyle" xmi:id="_t5b_x402"/><element xmi:type="uml:Message" href="19373853-Task5b.uml#_t5b_msg131"/>
+<bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_t5b_x403" points="[0, 0, 0, 0]$[0, 0, 0, 0]"/>
+<sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x404" id="(0.5,0.963020030816641)"/><targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_t5b_x405" id="(0.5,0.963020030816641)"/></edges>
+</notation:Diagram>
