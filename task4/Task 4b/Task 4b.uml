@@ -8,13 +8,15 @@
       <ownedAttribute xmi:type="uml:Port" xmi:id="_Ifz64O_mEfGvi68xESvXQA" name="Port2" aggregation="composite"/>
       <packagedElement xmi:type="uml:Component" xmi:id="_D7HAoO_mEfGvi68xESvXQA" name="ResidentProfile">
         <ownedAttribute xmi:type="uml:Port" xmi:id="_B7ZgwO_oEfGvi68xESvXQA" name="Port1" aggregation="composite"/>
+        <realization xmi:type="uml:ComponentRealization" xmi:id="_GR_vwO_3EfGvi68xESvXQA" client="_UKVZkO_sEfGvi68xESvXQA" supplier="_D7HAoO_mEfGvi68xESvXQA" realizingClassifier="_UKVZkO_sEfGvi68xESvXQA"/>
       </packagedElement>
     </packagedElement>
   </packagedElement>
-  <packagedElement xmi:type="uml:Component" xmi:id="_Wyz74O_lEfGvi68xESvXQA" name="Cloud Services">
+  <packagedElement xmi:type="uml:Component" xmi:id="_Wyz74O_lEfGvi68xESvXQA" name="AccommodationPortal">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_4eq44O_tEfGvi68xESvXQA" client="_Wyz74O_lEfGvi68xESvXQA" supplier="_-xfJgO_nEfGvi68xESvXQA" contract="_-xfJgO_nEfGvi68xESvXQA"/>
     <realization xmi:type="uml:ComponentRealization" xmi:id="_RXdmIO_oEfGvi68xESvXQA" client="_VtSeQO_lEfGvi68xESvXQA" supplier="_Wyz74O_lEfGvi68xESvXQA" realizingClassifier="_VtSeQO_lEfGvi68xESvXQA"/>
     <realization xmi:type="uml:ComponentRealization" xmi:id="_SHpF4O_oEfGvi68xESvXQA" client="_PBsBkO_oEfGvi68xESvXQA" supplier="_Wyz74O_lEfGvi68xESvXQA" realizingClassifier="_PBsBkO_oEfGvi68xESvXQA"/>
-    <realization xmi:type="uml:ComponentRealization" xmi:id="_DkfdIO_2EfGyfrhMVe7MQA" client="_jnLL8O_1EfGyfrhMVe7MQA" supplier="_Wyz74O_lEfGvi68xESvXQA" realizingClassifier="_jnLL8O_1EfGyfrhMVe7MQA"/>
+    <realization xmi:type="uml:ComponentRealization" xmi:id="_HPX9APACEfGz1oPAbTXzfA" client="_oG1-wPABEfGz1oPAbTXzfA" supplier="_Wyz74O_lEfGvi68xESvXQA" realizingClassifier="_oG1-wPABEfGz1oPAbTXzfA"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Component" xmi:id="_awc2IO_lEfGvi68xESvXQA" name="Contract">
     <packagedElement xmi:type="uml:Dependency" xmi:id="_iWPtYO_mEfGvi68xESvXQA" client="_awc2IO_lEfGvi68xESvXQA" supplier="_YJ5OIO_mEfGvi68xESvXQA"/>
@@ -34,124 +36,232 @@
       <packagedElement xmi:type="uml:Dependency" xmi:id="_bcDF8O_nEfGvi68xESvXQA" client="_U4ddIO_nEfGvi68xESvXQA" supplier="_CXKhoO_mEfGvi68xESvXQA"/>
     </packagedElement>
     <packagedElement xmi:type="uml:Component" xmi:id="_wDGCcO_nEfGvi68xESvXQA" name="ParcelCollection">
-      <packagedElement xmi:type="uml:Usage" xmi:id="_7tj9IO_1EfGyfrhMVe7MQA" client="_wDGCcO_nEfGvi68xESvXQA" supplier="_5TGF0O_1EfGyfrhMVe7MQA"/>
+      <packagedElement xmi:type="uml:Usage" xmi:id="_8gEhsPABEfGz1oPAbTXzfA" client="_wDGCcO_nEfGvi68xESvXQA" supplier="_2r3HYPABEfGz1oPAbTXzfA"/>
     </packagedElement>
   </packagedElement>
   <packagedElement xmi:type="uml:Interface" xmi:id="_-xfJgO_nEfGvi68xESvXQA" name="ProfileForm"/>
   <packagedElement xmi:type="uml:Usage" xmi:id="_FIB00O_oEfGvi68xESvXQA" client="_B7ZgwO_oEfGvi68xESvXQA" supplier="_-xfJgO_nEfGvi68xESvXQA"/>
   <packagedElement xmi:type="uml:Component" xmi:id="_PBsBkO_oEfGvi68xESvXQA" name="RoomInventoryDatabace">
     <packagedElement xmi:type="uml:Component" xmi:id="_iTsdwO_oEfGvi68xESvXQA" name="MaintenanceReporting">
-      <packagedElement xmi:type="uml:Dependency" xmi:id="_BpvnsO_2EfGyfrhMVe7MQA" client="_iTsdwO_oEfGvi68xESvXQA" supplier="_9oGXMO_1EfGyfrhMVe7MQA"/>
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_JDRjkPACEfGz1oPAbTXzfA" client="_iTsdwO_oEfGvi68xESvXQA" supplier="_2r2gUPABEfGz1oPAbTXzfA"/>
     </packagedElement>
     <packagedElement xmi:type="uml:Component" xmi:id="_oIVV4O_oEfGvi68xESvXQA" name="RoomInventory"/>
   </packagedElement>
   <packagedElement xmi:type="uml:Component" xmi:id="_TUCAgO_oEfGvi68xESvXQA" name="RoomSelection">
     <packagedElement xmi:type="uml:Usage" xmi:id="_X7mBgO_oEfGvi68xESvXQA" client="_TUCAgO_oEfGvi68xESvXQA" supplier="_-xfJgO_nEfGvi68xESvXQA"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Component" xmi:id="_jnLL8O_1EfGyfrhMVe7MQA" name="WardenSubsystem">
-    <packagedElement xmi:type="uml:Dependency" xmi:id="_jnLL8e_1EfGyfrhMVe7MQA" client="_jnLL8O_1EfGyfrhMVe7MQA">
+  <packagedElement xmi:type="uml:Component" xmi:id="_wYSH8O_qEfGvi68xESvXQA" name="API Gateway">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_7WyK8O_sEfGvi68xESvXQA" name="Accomodation" client="_wYSH8O_qEfGvi68xESvXQA" supplier="_01avsO_sEfGvi68xESvXQA" contract="_01avsO_sEfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_y9FnAO_qEfGvi68xESvXQA" name="Workforce Management Service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_ptrsoO_0EfGvi68xESvXQA" client="_y9FnAO_qEfGvi68xESvXQA" supplier="_va8OkO_tEfGvi68xESvXQA" contract="_va8OkO_tEfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_0szRIO_qEfGvi68xESvXQA" name="Admissions Service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_1BMBMO_0EfGvi68xESvXQA" client="_0szRIO_qEfGvi68xESvXQA" supplier="_xJrBQO_tEfGvi68xESvXQA" contract="_xJrBQO_tEfGvi68xESvXQA"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_2AnBYO_1EfGvi68xESvXQA" client="_0szRIO_qEfGvi68xESvXQA" supplier="_LceX8O_0EfGvi68xESvXQA" contract="_LceX8O_0EfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_2zfQ0O_qEfGvi68xESvXQA" name="Allocations Service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_8vX04O_0EfGvi68xESvXQA" client="_2zfQ0O_qEfGvi68xESvXQA" supplier="_xJrBQO_tEfGvi68xESvXQA" contract="_xJrBQO_tEfGvi68xESvXQA"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_-B7o8O_0EfGvi68xESvXQA" client="_2zfQ0O_qEfGvi68xESvXQA" supplier="_y_3G0O_tEfGvi68xESvXQA" contract="_y_3G0O_tEfGvi68xESvXQA"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_KN-IAO_1EfGvi68xESvXQA" client="_2zfQ0O_qEfGvi68xESvXQA" supplier="_LceX8O_0EfGvi68xESvXQA" contract="_LceX8O_0EfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_Pd7xUO_rEfGvi68xESvXQA" name="Pricing and Tenancy">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_IOaEAO_1EfGvi68xESvXQA" client="_Pd7xUO_rEfGvi68xESvXQA" supplier="_LceX8O_0EfGvi68xESvXQA" contract="_LceX8O_0EfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_SXCFYO_rEfGvi68xESvXQA" name="Compliance Service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_K5OPAO_2EfGvi68xESvXQA" client="_SXCFYO_rEfGvi68xESvXQA" supplier="_RWIS8O_0EfGvi68xESvXQA" contract="_RWIS8O_0EfGvi68xESvXQA"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_uSK5kO_2EfGvi68xESvXQA" client="_SXCFYO_rEfGvi68xESvXQA" supplier="_LceX8O_0EfGvi68xESvXQA" contract="_LceX8O_0EfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_eM5gIO_rEfGvi68xESvXQA" name="Estate Maintenance Service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_VqG-sO_2EfGvi68xESvXQA" client="_eM5gIO_rEfGvi68xESvXQA" supplier="_SjA80O_0EfGvi68xESvXQA" contract="_SjA80O_0EfGvi68xESvXQA"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_v5VrsO_2EfGvi68xESvXQA" client="_eM5gIO_rEfGvi68xESvXQA" supplier="_LceX8O_0EfGvi68xESvXQA" contract="_LceX8O_0EfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_v7iFEO_rEfGvi68xESvXQA" name="Billing/Fines/Deposit Adjudication Service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_kiQesO_2EfGvi68xESvXQA" client="_v7iFEO_rEfGvi68xESvXQA" supplier="_Uu8o4O_0EfGvi68xESvXQA" contract="_Uu8o4O_0EfGvi68xESvXQA"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_1Pep8O_2EfGvi68xESvXQA" client="_v7iFEO_rEfGvi68xESvXQA" supplier="_LceX8O_0EfGvi68xESvXQA" contract="_LceX8O_0EfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_4yEn8O_rEfGvi68xESvXQA" name="Business Intelligence Service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_lRIW4O_2EfGvi68xESvXQA" client="_4yEn8O_rEfGvi68xESvXQA" supplier="_WpOkQO_0EfGvi68xESvXQA" contract="_WpOkQO_0EfGvi68xESvXQA"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_2jLtgO_2EfGvi68xESvXQA" client="_4yEn8O_rEfGvi68xESvXQA" supplier="_LceX8O_0EfGvi68xESvXQA" contract="_LceX8O_0EfGvi68xESvXQA"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_7kkjwO_2EfGvi68xESvXQA" client="_4yEn8O_rEfGvi68xESvXQA" supplier="_SjA80O_0EfGvi68xESvXQA" contract="_SjA80O_0EfGvi68xESvXQA"/>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_9RexgO_2EfGvi68xESvXQA" client="_4yEn8O_rEfGvi68xESvXQA" supplier="_y_3G0O_tEfGvi68xESvXQA" contract="_y_3G0O_tEfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_Gm5CsO_sEfGvi68xESvXQA" name="Warden Operations">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_nn3vUO_3EfGvi68xESvXQA" client="_Gm5CsO_sEfGvi68xESvXQA" supplier="_JmTZIO_3EfGvi68xESvXQA" contract="_JmTZIO_3EfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_NOb-cO_sEfGvi68xESvXQA" name="University Student Information System">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_maHiwO_3EfGvi68xESvXQA" client="_NOb-cO_sEfGvi68xESvXQA" supplier="_KO64UO_3EfGvi68xESvXQA" contract="_KO64UO_3EfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_UKVZkO_sEfGvi68xESvXQA" name="StudentProfile">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_W3pTYO_3EfGvi68xESvXQA" client="_UKVZkO_sEfGvi68xESvXQA" supplier="_JJeTMO_3EfGvi68xESvXQA" contract="_JJeTMO_3EfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_WK14wO_sEfGvi68xESvXQA" name="Warden Incidents">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_IGFuIO_4EfGvi68xESvXQA" client="_WK14wO_sEfGvi68xESvXQA" supplier="_Kif7oO_3EfGvi68xESvXQA" contract="_Kif7oO_3EfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_bbCnEO_sEfGvi68xESvXQA" name="Notifications">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_JDg_sO_4EfGvi68xESvXQA" client="_bbCnEO_sEfGvi68xESvXQA" supplier="_K7ax8O_3EfGvi68xESvXQA" contract="_K7ax8O_3EfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_dXV7sO_sEfGvi68xESvXQA" name="IoT Telemetry">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_KALcQO_4EfGvi68xESvXQA" client="_dXV7sO_sEfGvi68xESvXQA" supplier="_LUdkEO_3EfGvi68xESvXQA" contract="_LUdkEO_3EfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_jZ7JMO_sEfGvi68xESvXQA" name="University Finance System">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_Kz0fsO_4EfGvi68xESvXQA" client="_jZ7JMO_sEfGvi68xESvXQA" supplier="_LnVcwO_3EfGvi68xESvXQA" contract="_LnVcwO_3EfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_mFNqwO_sEfGvi68xESvXQA" name="Tenancy Deposit Protection System">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_LSLPoO_4EfGvi68xESvXQA" client="_mFNqwO_sEfGvi68xESvXQA" supplier="_MAotkO_3EfGvi68xESvXQA" contract="_MAotkO_3EfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_01avsO_sEfGvi68xESvXQA" name="AccomodationAPI"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_H054gO_tEfGvi68xESvXQA" client="_01avsO_sEfGvi68xESvXQA" supplier="_Wyz74O_lEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_va8OkO_tEfGvi68xESvXQA" name="WorkforceManagement"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_xJrBQO_tEfGvi68xESvXQA" name="Admissions"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_y_3G0O_tEfGvi68xESvXQA" name="Allocations"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_LceX8O_0EfGvi68xESvXQA" name="PricingAndTenancy"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_RWIS8O_0EfGvi68xESvXQA" name="Compliance"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_SjA80O_0EfGvi68xESvXQA" name="EstateMaintenance"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_Uu8o4O_0EfGvi68xESvXQA" name="BillingFinesDeposit"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_WpOkQO_0EfGvi68xESvXQA" name="BusinessIntelligence"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_lP4EkO_0EfGvi68xESvXQA" client="_va8OkO_tEfGvi68xESvXQA" supplier="_wYSH8O_qEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_--1WEO_0EfGvi68xESvXQA" client="_xJrBQO_tEfGvi68xESvXQA" supplier="_wYSH8O_qEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="__xbQoO_0EfGvi68xESvXQA" client="_y_3G0O_tEfGvi68xESvXQA" supplier="_wYSH8O_qEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_LPa98O_1EfGvi68xESvXQA" client="_LceX8O_0EfGvi68xESvXQA" supplier="_LSMYYO_lEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_OeRqIO_2EfGvi68xESvXQA" client="_RWIS8O_0EfGvi68xESvXQA" supplier="_wYSH8O_qEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_XEWIEO_2EfGvi68xESvXQA" client="_SjA80O_0EfGvi68xESvXQA" supplier="_wYSH8O_qEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_gi7iYO_2EfGvi68xESvXQA" client="_Uu8o4O_0EfGvi68xESvXQA" supplier="_wYSH8O_qEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_hdPOgO_2EfGvi68xESvXQA" client="_WpOkQO_0EfGvi68xESvXQA" supplier="_wYSH8O_qEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_JJeTMO_3EfGvi68xESvXQA" name="StudentProfile"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_JmTZIO_3EfGvi68xESvXQA" name="WardenOperations"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_KO64UO_3EfGvi68xESvXQA" name="StudentInformation"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_Kif7oO_3EfGvi68xESvXQA" name="WardenIncidents"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_K7ax8O_3EfGvi68xESvXQA" name="Notifications"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_LUdkEO_3EfGvi68xESvXQA" name="Telemetry"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_LnVcwO_3EfGvi68xESvXQA" name="UniversityFinance"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_MAotkO_3EfGvi68xESvXQA" name="DepositProtection"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_Y9_U0O_3EfGvi68xESvXQA" client="_JJeTMO_3EfGvi68xESvXQA" supplier="_2zfQ0O_qEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_4Vwo8O_3EfGvi68xESvXQA" client="_LUdkEO_3EfGvi68xESvXQA" supplier="_4yEn8O_rEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_-ds3kO_3EfGvi68xESvXQA" client="_LUdkEO_3EfGvi68xESvXQA" supplier="_eM5gIO_rEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_BbOYoO_4EfGvi68xESvXQA" client="_LnVcwO_3EfGvi68xESvXQA" supplier="_v7iFEO_rEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_DJ12kO_4EfGvi68xESvXQA" client="_MAotkO_3EfGvi68xESvXQA" supplier="_v7iFEO_rEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_EGdP0O_4EfGvi68xESvXQA" client="_K7ax8O_3EfGvi68xESvXQA" supplier="_SXCFYO_rEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_FbIjwO_4EfGvi68xESvXQA" client="_LSMYYO_lEfGvi68xESvXQA" supplier="_Pd7xUO_rEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_G3U08O_4EfGvi68xESvXQA" client="_Kif7oO_3EfGvi68xESvXQA" supplier="_v7iFEO_rEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_gdpH0O_4EfGvi68xESvXQA" client="_KO64UO_3EfGvi68xESvXQA" supplier="_0szRIO_qEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_ktLDUO_4EfGvi68xESvXQA" client="_JmTZIO_3EfGvi68xESvXQA" supplier="_y9FnAO_qEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_oG1-wPABEfGz1oPAbTXzfA" name="WardenSubsystem">
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_oG1-wfABEfGz1oPAbTXzfA" client="_oG1-wPABEfGz1oPAbTXzfA">
       <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/Task%204b/Task%204b.uml#_8kr5wO_yEfGyfrhMVe7MQA"/>
     </packagedElement>
-    <packagedElement xmi:type="uml:Component" xmi:id="_jnLL8u_1EfGyfrhMVe7MQA" name="WardenAPIGateway"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_oG1-wvABEfGz1oPAbTXzfA" name="WardenAPIGateway"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Component" xmi:id="_oD2yoO_1EfGyfrhMVe7MQA" name="Shift duty service">
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_oD2yoe_1EfGyfrhMVe7MQA" client="_oD2yoO_1EfGyfrhMVe7MQA">
-      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_-yRIUO8FEfGX0o8Betq14w"/>
-      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_-yRIUO8FEfGX0o8Betq14w"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_tcbjYPABEfGz1oPAbTXzfA" name="Hall com service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcbjYfABEfGz1oPAbTXzfA" client="_tcbjYPABEfGz1oPAbTXzfA">
+      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_LvpkwO8GEfGX0o8Betq14w"/>
+      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_LvpkwO8GEfGX0o8Betq14w"/>
     </interfaceRealization>
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_oD2you_1EfGyfrhMVe7MQA" client="_oD2yoO_1EfGyfrhMVe7MQA">
-      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_Q4obUO8HEfGX0o8Betq14w"/>
-      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_Q4obUO8HEfGX0o8Betq14w"/>
-    </interfaceRealization>
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_oD2yo-_1EfGyfrhMVe7MQA" client="_oD2yoO_1EfGyfrhMVe7MQA">
-      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_cL1N4O8HEfGX0o8Betq14w"/>
-      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_cL1N4O8HEfGX0o8Betq14w"/>
-    </interfaceRealization>
-    <packagedElement xmi:type="uml:Usage" xmi:id="_oD2ypO_1EfGyfrhMVe7MQA" client="_oD2yoO_1EfGyfrhMVe7MQA">
-      <supplier xmi:type="uml:Component" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/Task%204b/Task%204b.uml#_OE5eoO_nEfGvi68xESvXQA"/>
-    </packagedElement>
-    <packagedElement xmi:type="uml:Usage" xmi:id="_oD2ype_1EfGyfrhMVe7MQA" client="_oD2yoO_1EfGyfrhMVe7MQA">
-      <supplier xmi:type="uml:Component" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/Task%204b/Task%204b.uml#_FjT4EO_nEfGvi68xESvXQA"/>
-    </packagedElement>
-    <packagedElement xmi:type="uml:Usage" xmi:id="_JaV2MO_2EfGyfrhMVe7MQA" client="_oD2yoO_1EfGyfrhMVe7MQA" supplier="_OE5eoO_nEfGvi68xESvXQA"/>
-    <packagedElement xmi:type="uml:Usage" xmi:id="_STCVMO_2EfGyfrhMVe7MQA" client="_oD2yoO_1EfGyfrhMVe7MQA" supplier="_FjT4EO_nEfGvi68xESvXQA"/>
-  </packagedElement>
-  <packagedElement xmi:type="uml:Component" xmi:id="_pyLVoO_1EfGyfrhMVe7MQA" name="Maitenence service">
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_pyLVoe_1EfGyfrhMVe7MQA" client="_pyLVoO_1EfGyfrhMVe7MQA">
-      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_A5G5AO8GEfGX0o8Betq14w"/>
-      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_A5G5AO8GEfGX0o8Betq14w"/>
-    </interfaceRealization>
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_pyLVou_1EfGyfrhMVe7MQA" client="_pyLVoO_1EfGyfrhMVe7MQA">
-      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_jg8aQO8HEfGX0o8Betq14w"/>
-      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_jg8aQO8HEfGX0o8Betq14w"/>
-    </interfaceRealization>
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_pyLVo-_1EfGyfrhMVe7MQA" client="_pyLVoO_1EfGyfrhMVe7MQA">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcbjYvABEfGz1oPAbTXzfA" client="_tcbjYPABEfGz1oPAbTXzfA">
       <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_U1cZsO8IEfGX0o8Betq14w"/>
       <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_U1cZsO8IEfGX0o8Betq14w"/>
     </interfaceRealization>
-    <packagedElement xmi:type="uml:Usage" xmi:id="_pyLVpO_1EfGyfrhMVe7MQA" client="_pyLVoO_1EfGyfrhMVe7MQA">
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_tcd_oPABEfGz1oPAbTXzfA" name="Shift duty service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcd_ofABEfGz1oPAbTXzfA" client="_tcd_oPABEfGz1oPAbTXzfA">
+      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_-yRIUO8FEfGX0o8Betq14w"/>
+      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_-yRIUO8FEfGX0o8Betq14w"/>
+    </interfaceRealization>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcd_ovABEfGz1oPAbTXzfA" client="_tcd_oPABEfGz1oPAbTXzfA">
+      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_Q4obUO8HEfGX0o8Betq14w"/>
+      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_Q4obUO8HEfGX0o8Betq14w"/>
+    </interfaceRealization>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcd_o_ABEfGz1oPAbTXzfA" client="_tcd_oPABEfGz1oPAbTXzfA">
+      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_cL1N4O8HEfGX0o8Betq14w"/>
+      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_cL1N4O8HEfGX0o8Betq14w"/>
+    </interfaceRealization>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_tcd_pPABEfGz1oPAbTXzfA" client="_tcd_oPABEfGz1oPAbTXzfA">
+      <supplier xmi:type="uml:Component" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/Task%204b/Task%204b.uml#_OE5eoO_nEfGvi68xESvXQA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_tcd_pfABEfGz1oPAbTXzfA" client="_tcd_oPABEfGz1oPAbTXzfA">
+      <supplier xmi:type="uml:Component" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/Task%204b/Task%204b.uml#_FjT4EO_nEfGvi68xESvXQA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_tcd_pvABEfGz1oPAbTXzfA" client="_tcd_oPABEfGz1oPAbTXzfA">
+      <supplier xmi:type="uml:Component" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000006/COMP5047-Group-39-main%20(2).zip/COMP5047-Group-39-main/task4/Task%204b/Task%204b.uml#_OE5eoO_nEfGvi68xESvXQA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_tcd_p_ABEfGz1oPAbTXzfA" client="_tcd_oPABEfGz1oPAbTXzfA">
+      <supplier xmi:type="uml:Component" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000006/COMP5047-Group-39-main%20(2).zip/COMP5047-Group-39-main/task4/Task%204b/Task%204b.uml#_FjT4EO_nEfGvi68xESvXQA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_Kf4EcPACEfGz1oPAbTXzfA" client="_tcd_oPABEfGz1oPAbTXzfA" supplier="_2r3HYPABEfGz1oPAbTXzfA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_tcd_qPABEfGz1oPAbTXzfA" name="Saftey and incidents service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcd_qfABEfGz1oPAbTXzfA" client="_tcd_qPABEfGz1oPAbTXzfA">
+      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_HvQRcO8GEfGX0o8Betq14w"/>
+      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_HvQRcO8GEfGX0o8Betq14w"/>
+    </interfaceRealization>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcd_qvABEfGz1oPAbTXzfA" client="_tcd_qPABEfGz1oPAbTXzfA">
+      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_htqCQO8IEfGX0o8Betq14w"/>
+      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_htqCQO8IEfGX0o8Betq14w"/>
+    </interfaceRealization>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcd_q_ABEfGz1oPAbTXzfA" client="_tcd_qPABEfGz1oPAbTXzfA">
+      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_XXWVwO8IEfGX0o8Betq14w"/>
+      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_XXWVwO8IEfGX0o8Betq14w"/>
+    </interfaceRealization>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcd_rPABEfGz1oPAbTXzfA" client="_tcd_qPABEfGz1oPAbTXzfA">
+      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_U1cZsO8IEfGX0o8Betq14w"/>
+      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_U1cZsO8IEfGX0o8Betq14w"/>
+    </interfaceRealization>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_tcd_rfABEfGz1oPAbTXzfA" name="WardenAPIGateway"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_tcd_rvABEfGz1oPAbTXzfA" name="Maitenence service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcd_r_ABEfGz1oPAbTXzfA" client="_tcd_rvABEfGz1oPAbTXzfA">
+      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_A5G5AO8GEfGX0o8Betq14w"/>
+      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_A5G5AO8GEfGX0o8Betq14w"/>
+    </interfaceRealization>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcd_sPABEfGz1oPAbTXzfA" client="_tcd_rvABEfGz1oPAbTXzfA">
+      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_jg8aQO8HEfGX0o8Betq14w"/>
+      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_jg8aQO8HEfGX0o8Betq14w"/>
+    </interfaceRealization>
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcd_sfABEfGz1oPAbTXzfA" client="_tcd_rvABEfGz1oPAbTXzfA">
+      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_U1cZsO8IEfGX0o8Betq14w"/>
+      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_U1cZsO8IEfGX0o8Betq14w"/>
+    </interfaceRealization>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_tcd_svABEfGz1oPAbTXzfA" client="_tcd_rvABEfGz1oPAbTXzfA">
       <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/Task%204b/Task%204b.uml#_tT2XgO_zEfGyfrhMVe7MQA"/>
     </packagedElement>
-    <packagedElement xmi:type="uml:Usage" xmi:id="_Hbzs8O_2EfGyfrhMVe7MQA" client="_pyLVoO_1EfGyfrhMVe7MQA" supplier="_9oGXMO_1EfGyfrhMVe7MQA"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_tcd_s_ABEfGz1oPAbTXzfA" client="_tcd_rvABEfGz1oPAbTXzfA">
+      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000006/COMP5047-Group-39-main%20(2).zip/COMP5047-Group-39-main/task4/Task%204b/Task%204b.uml#_9oGXMO_1EfGyfrhMVe7MQA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_IUS9sPACEfGz1oPAbTXzfA" client="_tcd_rvABEfGz1oPAbTXzfA" supplier="_2r2gUPABEfGz1oPAbTXzfA"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Component" xmi:id="_rbHCUO_1EfGyfrhMVe7MQA" name="Inspection service">
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_rbHCUe_1EfGyfrhMVe7MQA" client="_rbHCUO_1EfGyfrhMVe7MQA">
+  <packagedElement xmi:type="uml:Component" xmi:id="_tcemsPABEfGz1oPAbTXzfA" name="Inspection service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcemsfABEfGz1oPAbTXzfA" client="_tcemsPABEfGz1oPAbTXzfA">
       <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_NoZ2IO8GEfGX0o8Betq14w"/>
       <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_NoZ2IO8GEfGX0o8Betq14w"/>
     </interfaceRealization>
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_rbHCUu_1EfGyfrhMVe7MQA" client="_rbHCUO_1EfGyfrhMVe7MQA">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcemsvABEfGz1oPAbTXzfA" client="_tcemsPABEfGz1oPAbTXzfA">
       <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#__TeGAO8HEfGX0o8Betq14w"/>
       <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#__TeGAO8HEfGX0o8Betq14w"/>
     </interfaceRealization>
   </packagedElement>
-  <packagedElement xmi:type="uml:Component" xmi:id="_tzgdEO_1EfGyfrhMVe7MQA" name="Parcel managment service">
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tzgdEe_1EfGyfrhMVe7MQA" client="_tzgdEO_1EfGyfrhMVe7MQA">
+  <packagedElement xmi:type="uml:Component" xmi:id="_tcems_ABEfGz1oPAbTXzfA" name="Parcel managment service">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcemtPABEfGz1oPAbTXzfA" client="_tcems_ABEfGz1oPAbTXzfA">
       <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_EpCucO8GEfGX0o8Betq14w"/>
       <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_EpCucO8GEfGX0o8Betq14w"/>
     </interfaceRealization>
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tzgdEu_1EfGyfrhMVe7MQA" client="_tzgdEO_1EfGyfrhMVe7MQA">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcemtfABEfGz1oPAbTXzfA" client="_tcems_ABEfGz1oPAbTXzfA">
       <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_tWs-cO8HEfGX0o8Betq14w"/>
       <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_tWs-cO8HEfGX0o8Betq14w"/>
     </interfaceRealization>
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tzgdE-_1EfGyfrhMVe7MQA" client="_tzgdEO_1EfGyfrhMVe7MQA">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcemtvABEfGz1oPAbTXzfA" client="_tcems_ABEfGz1oPAbTXzfA">
       <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_8DpUAO8HEfGX0o8Betq14w"/>
       <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_8DpUAO8HEfGX0o8Betq14w"/>
     </interfaceRealization>
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tzgdFO_1EfGyfrhMVe7MQA" client="_tzgdEO_1EfGyfrhMVe7MQA">
+    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_tcemt_ABEfGz1oPAbTXzfA" client="_tcems_ABEfGz1oPAbTXzfA">
       <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_U1cZsO8IEfGX0o8Betq14w"/>
       <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_U1cZsO8IEfGX0o8Betq14w"/>
     </interfaceRealization>
-    <packagedElement xmi:type="uml:Dependency" xmi:id="_FbD9MO_2EfGyfrhMVe7MQA" client="_tzgdEO_1EfGyfrhMVe7MQA" supplier="_5TGF0O_1EfGyfrhMVe7MQA"/>
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_tcemuPABEfGz1oPAbTXzfA" client="_tcems_ABEfGz1oPAbTXzfA">
+      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000006/COMP5047-Group-39-main%20(2).zip/COMP5047-Group-39-main/task4/Task%204b/Task%204b.uml#_5TGF0O_1EfGyfrhMVe7MQA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Usage" xmi:id="_-BG2oPABEfGz1oPAbTXzfA" client="_tcems_ABEfGz1oPAbTXzfA" supplier="_OE5eoO_nEfGvi68xESvXQA"/>
+    <packagedElement xmi:type="uml:Usage" xmi:id="__BdgYPABEfGz1oPAbTXzfA" client="_tcems_ABEfGz1oPAbTXzfA" supplier="_FjT4EO_nEfGvi68xESvXQA"/>
   </packagedElement>
-  <packagedElement xmi:type="uml:Component" xmi:id="_yvsDMO_1EfGyfrhMVe7MQA" name="Saftey and incidents service">
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_yvsDMe_1EfGyfrhMVe7MQA" client="_yvsDMO_1EfGyfrhMVe7MQA">
-      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_HvQRcO8GEfGX0o8Betq14w"/>
-      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_HvQRcO8GEfGX0o8Betq14w"/>
-    </interfaceRealization>
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_yvsDMu_1EfGyfrhMVe7MQA" client="_yvsDMO_1EfGyfrhMVe7MQA">
-      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_htqCQO8IEfGX0o8Betq14w"/>
-      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_htqCQO8IEfGX0o8Betq14w"/>
-    </interfaceRealization>
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_yvsDM-_1EfGyfrhMVe7MQA" client="_yvsDMO_1EfGyfrhMVe7MQA">
-      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_XXWVwO8IEfGX0o8Betq14w"/>
-      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_XXWVwO8IEfGX0o8Betq14w"/>
-    </interfaceRealization>
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_yvsDNO_1EfGyfrhMVe7MQA" client="_yvsDMO_1EfGyfrhMVe7MQA">
-      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_U1cZsO8IEfGX0o8Betq14w"/>
-      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_U1cZsO8IEfGX0o8Betq14w"/>
-    </interfaceRealization>
-  </packagedElement>
-  <packagedElement xmi:type="uml:Component" xmi:id="_0gBYYO_1EfGyfrhMVe7MQA" name="Hall com service">
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_0gBYYe_1EfGyfrhMVe7MQA" client="_0gBYYO_1EfGyfrhMVe7MQA">
-      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_LvpkwO8GEfGX0o8Betq14w"/>
-      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_LvpkwO8GEfGX0o8Betq14w"/>
-    </interfaceRealization>
-    <interfaceRealization xmi:type="uml:InterfaceRealization" xmi:id="_0gBYYu_1EfGyfrhMVe7MQA" client="_0gBYYO_1EfGyfrhMVe7MQA">
-      <supplier xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_U1cZsO8IEfGX0o8Betq14w"/>
-      <contract xmi:type="uml:Interface" href="platform:/resource/.BndtoolsJAREditorTempFiles/temp/10000004/COMP5047-Group-39-main%20(1).zip/COMP5047-Group-39-main/task4/19359021%20Task4/task4(a).uml#_U1cZsO8IEfGX0o8Betq14w"/>
-    </interfaceRealization>
-  </packagedElement>
-  <packagedElement xmi:type="uml:Component" xmi:id="_2Xf3YO_1EfGyfrhMVe7MQA" name="WardenAPIGateway"/>
-  <packagedElement xmi:type="uml:Interface" xmi:id="_5TGF0O_1EfGyfrhMVe7MQA" name="IParcelManagment"/>
-  <packagedElement xmi:type="uml:Interface" xmi:id="_9oGXMO_1EfGyfrhMVe7MQA" name="IMaitanenceReport"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_2r2gUPABEfGz1oPAbTXzfA" name="IMaitanenceReport"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_2r3HYPABEfGz1oPAbTXzfA" name="IParcelManagment"/>
 </uml:Model>
