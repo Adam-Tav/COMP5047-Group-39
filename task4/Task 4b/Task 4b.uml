@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<uml:Model xmi:version="20131001" xmlns:xmi="http://www.omg.org/spec/XMI/20131001" xmlns:uml="http://www.eclipse.org/uml2/5.0.0/UML" xmi:id="_LSMYYO_lEfGvi68xESvXQA" name="Task 4b">
+  <packageImport xmi:type="uml:PackageImport" xmi:id="_LTc8oO_lEfGvi68xESvXQA">
+    <importedPackage xmi:type="uml:Model" href="pathmap://UML_LIBRARIES/UMLPrimitiveTypes.library.uml#_0"/>
+  </packageImport>
+  <packagedElement xmi:type="uml:Component" xmi:id="_VtSeQO_lEfGvi68xESvXQA" name="ResidentDatabase">
+    <packagedElement xmi:type="uml:Component" xmi:id="_CXKhoO_mEfGvi68xESvXQA" name="Resident">
+      <ownedAttribute xmi:type="uml:Port" xmi:id="_Ifz64O_mEfGvi68xESvXQA" name="Port2" aggregation="composite"/>
+      <packagedElement xmi:type="uml:Component" xmi:id="_D7HAoO_mEfGvi68xESvXQA" name="ResidentProfile">
+        <ownedAttribute xmi:type="uml:Port" xmi:id="_B7ZgwO_oEfGvi68xESvXQA" name="Port1" aggregation="composite"/>
+      </packagedElement>
+    </packagedElement>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_Wyz74O_lEfGvi68xESvXQA" name="Cloud Services">
+    <realization xmi:type="uml:ComponentRealization" xmi:id="_RXdmIO_oEfGvi68xESvXQA" client="_VtSeQO_lEfGvi68xESvXQA" supplier="_Wyz74O_lEfGvi68xESvXQA" realizingClassifier="_VtSeQO_lEfGvi68xESvXQA"/>
+    <realization xmi:type="uml:ComponentRealization" xmi:id="_SHpF4O_oEfGvi68xESvXQA" client="_PBsBkO_oEfGvi68xESvXQA" supplier="_Wyz74O_lEfGvi68xESvXQA" realizingClassifier="_PBsBkO_oEfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_awc2IO_lEfGvi68xESvXQA" name="Contract">
+    <packagedElement xmi:type="uml:Dependency" xmi:id="_iWPtYO_mEfGvi68xESvXQA" client="_awc2IO_lEfGvi68xESvXQA" supplier="_YJ5OIO_mEfGvi68xESvXQA"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_YJ5OIO_mEfGvi68xESvXQA" name="VirtualTour"/>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_kY3FYO_mEfGvi68xESvXQA" name="SignContract"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_mpS28O_mEfGvi68xESvXQA" client="_Ifz64O_mEfGvi68xESvXQA" supplier="_kY3FYO_mEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Dependency" xmi:id="_r6YWEO_mEfGvi68xESvXQA" client="_kY3FYO_mEfGvi68xESvXQA" supplier="_awc2IO_lEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_BmHCsO_nEfGvi68xESvXQA" name="AccommodationFeatures">
+    <packagedElement xmi:type="uml:Component" xmi:id="_FjT4EO_nEfGvi68xESvXQA" name="VisitorManagement">
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_aqDoUO_nEfGvi68xESvXQA" client="_FjT4EO_nEfGvi68xESvXQA" supplier="_CXKhoO_mEfGvi68xESvXQA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_OE5eoO_nEfGvi68xESvXQA" name="DigitalKey">
+      <packagedElement xmi:type="uml:Usage" xmi:id="_Z4j58O_nEfGvi68xESvXQA" client="_OE5eoO_nEfGvi68xESvXQA" supplier="_CXKhoO_mEfGvi68xESvXQA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_U4ddIO_nEfGvi68xESvXQA" name="FacilityBooking">
+      <packagedElement xmi:type="uml:Dependency" xmi:id="_bcDF8O_nEfGvi68xESvXQA" client="_U4ddIO_nEfGvi68xESvXQA" supplier="_CXKhoO_mEfGvi68xESvXQA"/>
+    </packagedElement>
+    <packagedElement xmi:type="uml:Component" xmi:id="_wDGCcO_nEfGvi68xESvXQA" name="ParcelCollection"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Interface" xmi:id="_-xfJgO_nEfGvi68xESvXQA" name="ProfileForm"/>
+  <packagedElement xmi:type="uml:Usage" xmi:id="_FIB00O_oEfGvi68xESvXQA" client="_B7ZgwO_oEfGvi68xESvXQA" supplier="_-xfJgO_nEfGvi68xESvXQA"/>
+  <packagedElement xmi:type="uml:Component" xmi:id="_PBsBkO_oEfGvi68xESvXQA" name="RoomInventoryDatabace">
+    <packagedElement xmi:type="uml:Component" xmi:id="_iTsdwO_oEfGvi68xESvXQA" name="MaintenanceReporting"/>
+    <packagedElement xmi:type="uml:Component" xmi:id="_oIVV4O_oEfGvi68xESvXQA" name="RoomInventory"/>
+  </packagedElement>
+  <packagedElement xmi:type="uml:Component" xmi:id="_TUCAgO_oEfGvi68xESvXQA" name="RoomSelection">
+    <packagedElement xmi:type="uml:Usage" xmi:id="_X7mBgO_oEfGvi68xESvXQA" client="_TUCAgO_oEfGvi68xESvXQA" supplier="_-xfJgO_nEfGvi68xESvXQA"/>
+  </packagedElement>
+</uml:Model>
